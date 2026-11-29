@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T17:58:14.585713+00:00",
+  "generado": "2026-11-29T19:10:28.823404+00:00",
   "total": 10000,
   "productos": [
     {
@@ -4978,8 +4978,7 @@
       "tipo": "GAFAS",
       "tags": [
         "CALVIN KLEIN JEANS",
-        "LENTES DE SOL",
-        "URBANEX"
+        "LENTES DE SOL"
       ],
       "descripcion": ":description :Type :CaseSize [mm] :WaterResistance [m] DESCRIPCIÓN Gafas calvin klein jeans color turquesa para mujer protección 100 lente en policarbonato turquesa de 55 rectangular DETALLES Marca : Calvin Klein Jeans Ancho del puente [mm] : 16 País : China Color : Turquesa Material del Marco : Acetato Color del Marco : Turquesa Diseño del Marco : Rectangular Género : Mujer Material del Lente : Policarbonato Color del Lente : Turquesa Ancho del Lente [mm] : 55 Material : Acetato Name : Lentes De Sol Calvin Klein Jeans CKJ25604S 432 Polarizado : Si Largo de las patillas [mm] : 140 Color de las patillas : Turquesa Protección UV : 100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -47571,7 +47570,7 @@
           ],
           "precio": 879950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
