@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30T15:23:21.597065+00:00",
+  "generado": "2026-11-30T17:17:56.218943+00:00",
   "total": 10000,
   "productos": [
     {
@@ -19913,7 +19913,8 @@
         "EnviogratisTag",
         "INVICTA",
         "MED",
-        "PRO DIVER"
+        "PRO DIVER",
+        "URBANEX"
       ],
       "descripcion": ":description Quartz 43 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 51053 pro diver para men, tamaño de la caja 43 mm de stainless steel, tamaño del pulso 177 mm de stainless steel, color steel, pulso de 177 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Stainless Steel Color Pulso : Steel Ancho pulso [mm] : 22 Largo pulso [mm] : 177 Color Bisel : Dark Green BezelMaterial : ABS, Brass Marca : INVICTA BuckleType : Fold over safety Calendario : Date Material Caja : Stainless Steel Diseño Caja : Circular Color Caja : Steel Ancho Caja [mm] : 43 ClaspType : Regular Cristal : Mineral ChronographFunction : None Color : Steel País : Singapore Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : White LuminousMaterial : New Lite Material : Stainless Steel MovementCaliber : PC32 MovementComponents : Singapore MovementJewels : No SwissMade : No StoneType : None ShortDescription : Invicta Pro Diver Men 43mm Steel Tone Case Dark Green Brass+ABS Dial Steel Band PC32 Quartz Tipo : Quartz Resistencia al Agua [m] : 100 family : PF23923 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -20261,8 +20262,7 @@
         "enviogratistag",
         "INVICTA",
         "MED",
-        "PRO DIVER",
-        "URBANEX"
+        "PRO DIVER"
       ],
       "descripcion": ":description Quartz 40 [mm] 200 [m] DESCRIPCIÓN Reloj invicta 50525 pro diver para hombres, tamaño de la caja 40 mm de acero inoxidable, tamaño del pulso 184 mm de acero inoxidable, color oro, pulso de 184 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro Ancho pulso [mm] : 20 Largo pulso [mm] : 184 Color Bisel : Verde BezelMaterial : Latón Marca : Invicta BuckleType : Seguridad al doblar Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 40 ClaspType : Seguridad Cristal : Mineral ChronographFunction : Ninguno Color : Oro País : Singapur Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Nuevo Lite Material : Acero inoxidable MovementCaliber : PC32 MovementComponents : Singapur MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 200 family : PF23518 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -148900,6 +148900,7 @@
         "SILICONA",
         "TMI",
         "TRITNITA",
+        "URBANEX",
         "VH63"
       ],
       "descripcion": ":description Quartz 50 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 28002 pro diver para hombres, tamaño de la caja 50 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color azul, pulso de 210 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Azul Ancho pulso [mm] : 26 Largo pulso [mm] : 210 Color Bisel : Azul BezelMaterial : Metal Marca : Invicta BuckleType : Hebilla Calendario : Ninguno, Fecha, Día Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 50 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : 24 horas Color : Azul País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona MovementCaliber : VH63 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF10577 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -203905,7 +203906,7 @@
           ],
           "precio": 642475.0,
           "precio_tachado": 1499900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -368510,7 +368511,7 @@
           ],
           "precio": 74900.0,
           "precio_tachado": 74900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
