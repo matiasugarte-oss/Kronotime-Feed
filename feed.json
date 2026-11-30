@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30T21:01:14.311393+00:00",
+  "generado": "2026-11-30T22:16:46.973514+00:00",
   "total": 10000,
   "productos": [
     {
@@ -205,7 +205,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -11901,6 +11901,7 @@
         "STAINLESS STEEL",
         "STEEL",
         "TMI",
+        "URBANEX",
         "VD74",
         "WHITE"
       ],
@@ -21084,9 +21085,7 @@
         "enviogratistag",
         "INVICTA",
         "MED",
-        "SPECIALTY",
-        "URBANEX",
-        "VUELTAP"
+        "SPECIALTY"
       ],
       "descripcion": ":description Quartz 4234 [mm] 50 [m] DESCRIPCIÓN Reloj invicta 49960 specialty para señora, caballeros, tamaño de la caja 4234 mm de acero inoxidable, tamaño del pulso 179.174 mm de acero inoxidable, color oro, pulso de 179.174 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro Ancho pulso [mm] : 2016 Largo pulso [mm] : 179.174 Color Bisel : Oro BezelMaterial : Latón Marca : Invicta BuckleType : Botón de plegado Calendario : Fecha, día Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 4234 ClaspType : Botón pulsador Cristal : Mineral ChronographFunction : 24 horas Color : Oro País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Acero inoxidable MovementCaliber : VX3J MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 50 family : PF22821S Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -40475,7 +40474,10 @@
       ],
       "descripcion": ":description Quartz 38 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine tm 219012 manta para dama, tamaño de la caja 38 mm de acero inoxidable, tamaño del pulso 205 mm de acero inoxidable, color oro, acero, pulso de 205 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro, acero Ancho pulso [mm] : 20 Largo pulso [mm] : 205 Color Bisel : Azul BezelMaterial : Metal Marca : Technomarine Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro Ancho Caja [mm] : 38 ClaspType : Plegable, Seguridad Cristal : Mineral ChronographFunction : 60 minutos Color : Oro, acero País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : Tritnite Material : Acero inoxidable MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 200 serie : Ray family : TF0800 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944156_d450fe91-8059-438b-9967-272723a7812c.jpg?v=1786049400"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-219012.png?v=1796073670",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-219012.png?v=1796073671",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/219012-en-mu-eca-femenina.png?v=1796073673",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-219012.png?v=1796073674"
       ],
       "variantes": [
         {
@@ -40650,7 +40652,10 @@
       ],
       "descripcion": ":description Quartz 38 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine tm 219016 manta para dama, tamaño de la caja 38 mm de acero inoxidable, tamaño del pulso 200 mm de acero inoxidable, color oro rosa, acero, pulso de 200 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro rosa, acero Ancho pulso [mm] : 20 Largo pulso [mm] : 200 Color Bisel : Oro rosa BezelMaterial : Metal Marca : Technomarine Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro rosa Ancho Caja [mm] : 38 ClaspType : Plegable, Seguridad Cristal : Sapphire ChronographFunction : 60 minutos Color : Oro rosa, acero País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : Tritnite Material : Acero inoxidable MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 200 serie : Ray family : TF0800 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944118_c34bcea1-8dff-42d0-b465-63bc0c5a8e6c.jpg?v=1786049382"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-tm-219016.png?v=1796074120",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-tm-219016.png?v=1796074122",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/lifestyle-tm-219016.png?v=1796074123",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-tm-219016.png?v=1796074124"
       ],
       "variantes": [
         {
@@ -40712,7 +40717,10 @@
       ],
       "descripcion": ":description Quartz 42 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine tm 219020 manta para hombres, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de acero inoxidable, color oro, acero, pulso de 210 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro, acero Ancho pulso [mm] : 22 Largo pulso [mm] : 210 Color Bisel : Plata BezelMaterial : Metal Marca : Technomarine Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro Ancho Caja [mm] : 42 ClaspType : Plegable, Seguridad Cristal : Mineral ChronographFunction : 60 minutos Color : Oro, acero País : Japón Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Tritnite Material : Acero inoxidable MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 200 serie : Ray family : TF0799 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944071_d6957f22-0db1-45e8-8bfc-62a7b75d93ad.jpg?v=1786049377"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-tm-219020.png?v=1796076417",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/lifestyle-tm-219020.png?v=1796076420",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-tm-219020.png?v=1796076419",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-tm-219020.png?v=1796076421"
       ],
       "variantes": [
         {
@@ -41531,7 +41539,10 @@
       ],
       "descripcion": ":description Quartz 44.20 [mm] 10 [m] DESCRIPCIÓN Reloj technomarine tm 225071 mar vivo para hombres, tamaño de la caja 44.20 mm de acero inoxidable, tamaño del pulso 200.00 mm de silicona, color azul, pulso de 200.00 mm, resistencia al agua hasta 10 metros DETALLES Material Pulso : Silicona Color Pulso : Azul Ancho pulso [mm] : 22.00 Largo pulso [mm] : 200.00 Color Bisel : Azul, negro BezelMaterial : Metal Marca : Technomarine Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 44.20 ClaspType : Hebilla Cristal : Mineral Color : Azul Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Nuevo Lite Material : Silicona MovementCaliber : VD53C MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 10 serie : Mar Vivo family : TF1261 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678473861_f02e71e2-2a5b-409f-ba14-e6f8d151ab3c.jpg?v=1786045618"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-225071.png?v=1796075352",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-225071.png?v=1796075356",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/225071-en-mu-eca.png?v=1796075355",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-225071.png?v=1796075354"
       ],
       "variantes": [
         {
@@ -45071,7 +45082,10 @@
       ],
       "descripcion": ":description Quartz 42 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine tm-219003 manta para hombres, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de acero inoxidable, color oro, acero, pulso de 210 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro, Acero Ancho pulso [mm] : 22 Largo pulso [mm] : 210 Color Bisel : Azul BezelMaterial : Metal Marca : Technomarine BuckleType : - Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, Oro Ancho Caja [mm] : 42 ClaspType : - Cristal : Mineral Color : Oro, Acero País : Japón Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Tritnita Material : Acero inoxidable MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No Tipo : Quartz Resistencia al Agua [m] : 200 serie : Ray family : TF0799 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944248_3d326728-42bc-41f2-b1b0-34979c75a9d6.jpg?v=1784656169"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-219003.png?v=1796076452",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-219003.png?v=1796076455",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/219003-en-mu-eca.png?v=1796076454",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-219003.png?v=1796076457"
       ],
       "variantes": [
         {
@@ -117277,6 +117291,7 @@
         "PARENT_016426919994",
         "PLASTICO",
         "POLICARBONATO",
+        "URBANEX",
         "X13002"
       ],
       "descripcion": ":description :Type :CaseSize [mm] :WaterResistance [m] DESCRIPCIÓN Gafas levis color negro para mujer protección 100% uv lente en policarbonato gris de 51 ojo de gato DETALLES Marca : Levis Ancho del puente [mm] : 21 País : China Color : Negro Material del Marco : Plastico Color del Marco : Negro Diseño del Marco : Ojo de Gato Género : Mujer Material del Lente : Policarbonato Color del Lente : Gris Ancho del Lente [mm] : 51 Material : Plastico Name : Lentes Levis Outlook para Mujer LEV101W Polarizado : No Largo de las patillas [mm] : 145 Color de las patillas : Negros Protección UV : 100% UV Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -121696,8 +121711,7 @@
         "PARENT_886678475865",
         "RACING LEGENDS",
         "RELOJ TECHNOMARINE C",
-        "TECHNOMARINE",
-        "VUELTAP"
+        "TECHNOMARINE"
       ],
       "descripcion": ":description Análogo 44 [mm] 100 [m] DESCRIPCIÓN Reloj technomarine tm-525018 racing legends para hombre, tamaño de la caja 44 mm de acero inoxidable, tamaño del pulso 171 mm de acero inoxidable, color azul, pulso de 171 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Acero Inoxidable Color Pulso : Azul Ancho pulso [mm] : 21 Largo pulso [mm] : 171 Color Bisel : Azul Marca : Technomarine Calendario : No Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Azul Ancho Caja [mm] : 44 ClaspType : Broche Mariposa Cristal : Mineral Color : Azul País : Estados Unidos Tipo de Función : Cuarzo Género : Hombre Material : Acero Inoxidable MovementJewels : No SwissMade : No ShortDescription : Reloj TechnoMarine Colección Racing Legends Ref. TM-525018, caja 44mm en Acero Inoxidable color Azul, esfera Azul, correa de Acero Inoxidable Azul 21mm, resistente al agua hasta 100m WR. Cristal Mineral, movimiento cuarzo. Reloj original TechnoMarine para caballero. Tipo : Análogo Resistencia al Agua [m] : 100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -121717,7 +121731,7 @@
           ],
           "precio": 1129950.0,
           "precio_tachado": 2259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -149984,7 +149998,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -153946,7 +153960,10 @@
       ],
       "descripcion": ":description Quartz 44.00 [mm] 5 [m] DESCRIPCIÓN Reloj technomarine tm 525012 racing legends para hombres, tamaño de la caja 44.00 mm de acero inoxidable, tamaño del pulso 211.51 mm de silicona, color azul, pulso de 211.51 mm, resistencia al agua hasta 5 metros DETALLES Material Pulso : Silicona Color Pulso : Azul Ancho pulso [mm] : 28.89 Largo pulso [mm] : 211.51 Color Bisel : Azul BezelMaterial : Metal Marca : Technomarine Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Azul Ancho Caja [mm] : 44.00 ClaspType : Hebilla Cristal : Mineral Color : Azul Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Nuevo Lite Material : Silicona MovementCaliber : PC21 MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 5 serie : Racing Legends family : TF1285 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678475803_46e4fd71-a5e1-40c0-9cd8-f610558c62c5.jpg?v=1780768126"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-tm-525012.png?v=1796073968",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-tm-525012.png?v=1796073969",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/lifestyle-tm-525012.png?v=1796073970",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-tm-525012.png?v=1796073971"
       ],
       "variantes": [
         {
@@ -154114,7 +154131,10 @@
       ],
       "descripcion": ":description Quartz 44.00 [mm] 5 [m] DESCRIPCIÓN Reloj technomarine tm 525008 racing legends para hombres, tamaño de la caja 44.00 mm de acero inoxidable, tamaño del pulso 211.51 mm de silicona, color rojo oscuro, pulso de 211.51 mm, resistencia al agua hasta 5 metros DETALLES Material Pulso : Silicona Color Pulso : Rojo oscuro Ancho pulso [mm] : 28.89 Largo pulso [mm] : 211.51 Color Bisel : Rojo oscuro BezelMaterial : Metal Marca : Technomarine Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Negro Ancho Caja [mm] : 44.00 ClaspType : Hebilla Cristal : Mineral Color : Rojo oscuro Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Nuevo Lite Material : Silicona MovementCaliber : PC21 MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 5 serie : Racing Legends family : TF1285 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678475766_8ec41edb-24a6-4a69-b8d7-43d5d68e77c3.jpg?v=1780768107"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-525008.png?v=1796073873",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-525008.png?v=1796073875",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/525008-en-mu-eca.png?v=1796073876",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/imagen-4-con-posici-n-del-pulso-corregida.png?v=1796073881"
       ],
       "variantes": [
         {
@@ -157590,8 +157610,7 @@
         "TMI",
         "TRITNITA",
         "URBANEX",
-        "VUELTAP",
-        "VUELTAPMED"
+        "VUELTAP"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Análogo 43 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 30026 pro diver para hombre, tamaño de la caja 43 mm de acero inoxidable, tamaño del pulso 185 mm de acero inoxidable, color dorado, pulso de 185 mm, resistencia al agua hasta 100 metros DETALLES Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material Pulso : Acero Inoxidable Color Pulso : Dorado Ancho pulso [mm] : 22 Largo pulso [mm] : 185 Color Bisel : Negro Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería BezelMaterial : Metal Marca : Invicta BuckleType : Dobla la seguridad Calendario : Sí Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Dorado Ancho Caja [mm] : 43 ClaspType : Regular Cristal : Flame fusion ChronographFunction : Ninguna CrownType : empujar País : Estados Unidos Tipo de Función : Cuarzo Género : Hombre Interchangeable : No LuminousColor : Blanco Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería LuminousMaterial : Tritnita MovementCaliber : PC32 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguna ShortDescription : Es un estilo de vida que te proporciona seguridad y la mejor preciSíón marcando el tiempo. Contar con una pieza de invicta te empuja a cumplir tus metas, ofreciéndote la mejor tecnología al mejor precio. Tipo : Análogo Resistencia al Agua [m] : 100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -183558,8 +183577,7 @@
         "PARENT_4549526418839",
         "RELOJ CASIO G-SHOCK",
         "RESINA",
-        "Si",
-        "URBANEX"
+        "Si"
       ],
       "descripcion": ":description Digital 50 [mm] 200 [m] DESCRIPCIÓN Reloj g-shock dw-5900u-1dr g-shock 5900 para hombre, tamaño de la caja 50 mm de resina, tamaño del pulso 215 mm de resina, color negro, pulso de 215 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Resina Color Pulso : Negro Ancho pulso [mm] : 20 Largo pulso [mm] : 215 Color Bisel : Negro Marca : G-Shock Calendario : Sí Material Caja : Resina Diseño Caja : Cuadrado Color Caja : Negro Ancho Caja [mm] : 50 ClaspType : Hebilla Cristal : Mineral Color : Negro País : China Tipo de Función : Cuarzo Género : Hombre Material : Resina MovementJewels : No SwissMade : No ShortDescription : Reloj Casio G-Shock G-Shock 5900 DW-5900U-1DR, caja 50mm Negro resina, esfera Negro, correa resina Negro, 200m WR con calendario Tipo : Digital Resistencia al Agua [m] : 200 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -192036,9 +192054,10 @@
       ],
       "descripcion": "Reloj technomarine número de serie 220072 manta para dama, tamaño de la caja 40 mm de acero inoxidable, tamaño del pulso 195 mm de silicona, color negro, pulso de 195 mm, resistencia al agua hasta 200 metros Quartz 40 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine número de serie 220072 manta para dama, tamaño de la caja 40 mm de acero inoxidable, tamaño del pulso 195 mm de silicona, color negro, pulso de 195 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Silicona Color Pulso : Negro Ancho pulso [mm] : 26 Largo pulso [mm] : 195 Color Bisel : Oro BezelMaterial : Madreperla Marca : Technomarine Calendario : Ninguno Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 40 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : 60 minutos Color : Negro País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona MovementCaliber : VD54 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 200 serie : Sea family : TF0785 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678924998_befcc227-aaee-4351-99a7-f3eb1dcaacf4.jpg?v=1779223945",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_59e72b6e-fe12-4c97-ba8f-00ea4d69a84f.jpg?v=1779223946",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_3e84247f-c988-4a3d-bfd6-31c8713b7018.jpg?v=1779223946",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-220072.png?v=1796074909",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-220072.png?v=1796074913",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/220072-en-mu-eca-femenina.png?v=1796074913",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-220072.png?v=1796074914",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_48073712-7335-4827-b99a-a3df62c44c0a.jpg?v=1779223946"
       ],
       "variantes": [
@@ -213815,12 +213834,10 @@
       ],
       "descripcion": "Reloj technomarine número de serie 115385 cruise para dama, tamaño de la caja 40 mm de acero inoxidable, tamaño del pulso 205 mm de silicona, color blanco, pulso de 205 mm, resistencia al agua hasta 200 metros Quartz 40 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine número de serie 115385 cruise para dama, tamaño de la caja 40 mm de acero inoxidable, tamaño del pulso 205 mm de silicona, color blanco, pulso de 205 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Silicona Color Pulso : Blanco Ancho pulso [mm] : 24 Largo pulso [mm] : 205 Color Bisel : Plata BezelMaterial : Metal Marca : Technomarine Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro rosa Ancho Caja [mm] : 40 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : 60 segundos Color : Blanco País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona MovementCaliber : VD57 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Cristal Tipo : Quartz Resistencia al Agua [m] : 200 serie : Glitz stones : Crystal family : TF0954 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678973668_201.jpg?v=1779222488",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678973668_1.jpg?v=1779222489",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678973668_2.jpg?v=1779222489",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678973668_4.jpg?v=1779222489",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_104ea3f8-5710-42f9-aa81-8a6e188f9de6.jpg?v=1779222489",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_9f081fa7-30d8-490e-b897-a5fff8323860.jpg?v=1779222489",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-115385.png?v=1796073437",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-115385.png?v=1796073438",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/115385-en-mu-eca-femenina.png?v=1796073440",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-115385.png?v=1796073441",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_cdfcc812-0dc5-4bf1-a4bd-f4242af87e74.jpg?v=1779222489"
       ],
       "variantes": [
@@ -214439,9 +214456,10 @@
       ],
       "descripcion": "Reloj technomarine número de serie 116002 cruise para dama, tamaño de la caja 404040 mm de acero inoxidable, tamaño del pulso 180180180 mm de silicona, silicona, silicona, color blanco, negro, verde, pulso de 180180180 mm, resistencia al agua hasta 200 metros Quartz 404040 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine número de serie 116002 cruise para dama, tamaño de la caja 404040 mm de acero inoxidable, tamaño del pulso 180180180 mm de silicona, silicona, silicona, color blanco, negro, verde, pulso de 180180180 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Silicona, silicona, silicona Color Pulso : Blanco, negro, verde Ancho pulso [mm] : 262626 Largo pulso [mm] : 180180180 Color Bisel : Oro BezelMaterial : Metal Marca : Technomarine Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, Oro Ancho Caja [mm] : 404040 ClaspType : Regular, regular, regular Cristal : Flame Fusion ChronographFunction : 60 minutos Color : Blanco, negro, verde País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona, silicona, silicona MovementCaliber : YM12 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 200 serie : Pearl family : TF1105 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678969685.jpg?v=1779222444",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_26ca9590-68f8-4062-a096-8f1ea2e77ed7.jpg?v=1779222444",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_36fa25fb-cc91-4420-803a-44eecd3d414e.jpg?v=1779222444",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-116002.png?v=1796074196",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-116002.png?v=1796074198",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/116002-en-mu-eca-femenina.png?v=1796074198",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-116002.png?v=1796074199",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_3098f2c9-db51-4dbe-87b5-f73989a779f1.jpg?v=1779222444"
       ],
       "variantes": [
@@ -216790,10 +216808,10 @@
       ],
       "descripcion": "Reloj technomarine número de serie 118005 cruise para dama, tamaño de la caja 37.5 mm de acero inoxidable, tamaño del pulso 205 mm de silicona, color blanco, pulso de 205 mm, resistencia al agua hasta 100 metros Quartz 37.5 [mm] 100 [m] DESCRIPCIÓN Reloj technomarine número de serie 118005 cruise para dama, tamaño de la caja 37.5 mm de acero inoxidable, tamaño del pulso 205 mm de silicona, color blanco, pulso de 205 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Blanco Ancho pulso [mm] : 17 Largo pulso [mm] : 205 Color Bisel : Oro BezelMaterial : Metal Marca : Technomarine Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 37.5 ClaspType : Regular Cristal : Flame Fusion Color : Blanco País : suizo Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona MovementCaliber : 1069 MovementComponents : suizo MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 serie : Sea Lady family : TF0718 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678949274.jpg?v=1779222298",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678949274_201.jpg?v=1779222298",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_65a2a7f0-3e3d-4e92-8158-8064c965f184.jpg?v=1779222298",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_de6dc232-6530-46c7-b1aa-f1c02c43a7f4.jpg?v=1779222298",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-118005.png?v=1796075153",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-118005.png?v=1796075154",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/lifestyle-118005.png?v=1796075155",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-118005.png?v=1796075156",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_43dac861-e3b2-4205-b4c9-560d98b5bd4a.jpg?v=1779222298"
       ],
       "variantes": [
@@ -225658,9 +225676,9 @@
       ],
       "descripcion": "Reloj technomarine número de serie 124033 cruise para dama, tamaño de la caja 383838 mm de acero inoxidable, tamaño del pulso 205205205 mm de silicona, silicona, silicona, color negro, blanco, rosa, pulso de 205205205 mm, resistencia al agua hasta 100 metros Quartz 383838 [mm] 100 [m] DESCRIPCIÓN Reloj technomarine número de serie 124033 cruise para dama, tamaño de la caja 383838 mm de acero inoxidable, tamaño del pulso 205205205 mm de silicona, silicona, silicona, color negro, blanco, rosa, pulso de 205205205 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona, silicona, silicona Color Pulso : Negro, blanco, rosa Ancho pulso [mm] : 242424 Largo pulso [mm] : 205205205 Color Bisel : Negro BezelMaterial : Madreperla Marca : Technomarine Calendario : Ninguno Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero Ancho Caja [mm] : 383838 ClaspType : Hebilla, hebilla, hebilla Cristal : Mineral ChronographFunction : 60 segundos Color : Negro, blanco, rosa País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Silicona, silicona, silicona MovementCaliber : VD55 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 serie : Original family : TF1153 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678468225_1_117ec996-381a-406d-895c-1765774abfb5.jpg?v=1779221829",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_83343a36-4eee-471e-bf60-aeae8041d4c3.jpg?v=1779221829",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_a90edbd1-72c4-4caf-a158-481370b2780c.jpg?v=1779221829",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/kit-del-124033.png?v=1796075949",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/124033-con-pulso-negro-rosa-y-blanco.png?v=1796075952",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/124033-en-mu-eca-femenina.png?v=1796075954",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_cd2de3c8-e645-4825-9de6-7d4dab96b5ac.jpg?v=1779221829"
       ],
       "variantes": [
@@ -225783,10 +225801,11 @@
       ],
       "descripcion": "Reloj technomarine número de serie 124030 cruise para hombres, tamaño de la caja 434343 mm de acero inoxidable, tamaño del pulso 220220220 mm de silicona, silicona, silicona, color negro, blanco, verde, pulso de 220220220 mm, resistencia al agua hasta 100 metros Quartz 434343 [mm] 100 [m] DESCRIPCIÓN Reloj technomarine número de serie 124030 cruise para hombres, tamaño de la caja 434343 mm de acero inoxidable, tamaño del pulso 220220220 mm de silicona, silicona, silicona, color negro, blanco, verde, pulso de 220220220 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona, silicona, silicona Color Pulso : Negro, blanco, verde Ancho pulso [mm] : 27.527.527.5 Largo pulso [mm] : 220220220 Color Bisel : Negro BezelMaterial : Madreperla Marca : Technomarine Calendario : Ninguno Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 434343 ClaspType : Hebilla, hebilla, hebilla Cristal : Mineral ChronographFunction : 60 segundos Color : Negro, blanco, verde País : Japón Tipo de Función : Quartz Género : Hombre LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Silicona, silicona, silicona MovementCaliber : VD55 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 serie : Original family : TF1152 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678468195.jpg?v=1779221823",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678468195_1_7cdb739f-8c08-4c82-823e-8eb652b44e8f.jpg?v=1779221823",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_bdd4501a-0f1c-4b90-afd1-f06e3f0bdcda.jpg?v=1779221823",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_1948c671-412a-4278-a24b-67f3669aee0d.jpg?v=1779221823",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/kit-technomarine-124030-con-pulsos-intercambiables.png?v=1796072823",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/comparativa-con-dorado-ajustado-a-la-imagen-1.png?v=1796073188",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-124030_f9f74beb-b7f6-4a7b-a310-7eaca608087d.png?v=1796072827",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/124030-en-mu-eca.png?v=1796072829",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-124030.png?v=1796072831",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_26a3f722-bf97-41c4-b176-3cfdeec79ee1.jpg?v=1779221823"
       ],
       "variantes": [
@@ -226131,10 +226150,10 @@
       ],
       "descripcion": "Reloj technomarine tm-118128 cruise para hombre, tamaño de la caja 46.65 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color negro, pulso de 210 mm, resistencia al agua hasta 200 metros Quartz 46.65 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine tm-118128 cruise para hombre, tamaño de la caja 46.65 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color negro, pulso de 210 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Silicona Color Pulso : Negro Ancho pulso [mm] : 29.1 Largo pulso [mm] : 210 Color Bisel : Plata antigua, gris BezelMaterial : Metal Marca : TECHNOMARINE Calendario : Ninguna Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 46.65 ClaspType : Regular Cristal : Mineral ChronographFunction : 60 minutos Color : Negro País : Japón Tipo de Función : Quartz Género : Hombre LuminousColor : Ninguna LuminousMaterial : Ninguna Material : Silicona MovementCaliber : VD54 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguna Tipo : Quartz Resistencia al Agua [m] : 200 serie : California family : TF0790 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944842.jpg?v=1779221807",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944842_201.jpg?v=1779221807",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_5e0a5bdd-b89d-486f-a6fd-74533a9178cc.jpg?v=1779221807",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_e5fba689-bf5e-4f1e-8312-6100d0763475.jpg?v=1779221807",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-tm-118128.png?v=1796076177",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/lifestyle-tm-118128.png?v=1796076185",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-tm-118128.png?v=1796076185",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-tm-118128.png?v=1796076186",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_6b1414a7-04b2-498d-b1a3-60ef07d3c442.jpg?v=1779221807"
       ],
       "variantes": [
@@ -227344,11 +227363,10 @@
       ],
       "descripcion": "Reloj technomarine tm-219005 manta para hombres, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de acero inoxidable, color oro, pulso de 210 mm, resistencia al agua hasta 200 metros Quartz 42 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine tm-219005 manta para hombres, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de acero inoxidable, color oro, pulso de 210 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro Ancho pulso [mm] : 22 Largo pulso [mm] : 210 Color Bisel : Negro BezelMaterial : Metal Marca : Technomarine BuckleType : - Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 42 ClaspType : Plegado, seguridad Cristal : Mineral Color : Oro País : Japón Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Tritnita Material : Acero inoxidable MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No Tipo : Quartz Resistencia al Agua [m] : 200 serie : Ray family : TF0799 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944224.jpg?v=1779221746",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944224_201.jpg?v=1779221746",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678944224_202.jpg?v=1779221746",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_f3de3512-0516-4172-8a2f-4580f19ec2c8.jpg?v=1779221746",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_276d0284-7abe-4cb4-8783-33e9a752a491.jpg?v=1779221746",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-tm-219005.png?v=1796073773",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-tm-219005.png?v=1796073775",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/lifestyle-tm-219005.png?v=1796073776",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-tm-219005.png?v=1796073777",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_cca6e19a-3b32-4e1b-9c10-82103edb858d.jpg?v=1779221746"
       ],
       "variantes": [
@@ -265519,7 +265537,7 @@
         "TRITNITE",
         "URBANEX",
         "VH68",
-        "VUELTAPMED",
+        "VUELTAP",
         "WHITE"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Quartz 38 [mm] 30 [m] DESCRIPCIÓN Reloj invicta 1645 angel para lady, tamaño de la caja 38 mm de stainless steel, tamaño del pulso 198 mm de silicone, color black, pulso de 198 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Silicone Color Pulso : Black Ancho pulso [mm] : 22 Largo pulso [mm] : 198 Color Bisel : White BezelMaterial : Metal Marca : INVICTA BuckleType : Buckle Calendario : Date, Day Material Caja : Stainless Steel Diseño Caja : Circular Color Caja : Rose Gold Ancho Caja [mm] : 38 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : 24 Hour Color : Black País : Japan Género : Mujer Interchangeable : No LuminousColor : White LuminousMaterial : Tritnite Material : Silicone MovementCaliber : VH68 MovementComponents : Japan MovementJewels : No SwissMade : No StoneType : Crystal ShortDescription : INVICTA Angel Lady 38mm Stainless Steel Rose Gold White dial VH68 Quartz Tipo : Quartz Resistencia al Agua [m] : 30 stones : Crystal family : PF1480 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -319131,12 +319149,14 @@
         "TF1264",
         "TMI",
         "VD54",
-        "VERDE OLIVA",
-        "VUELTAP"
+        "VERDE OLIVA"
       ],
       "descripcion": ":description Quartz 41.00 [mm] 5 [m] DESCRIPCIÓN Reloj technomarine tm 225109 aqua quadrant para hombres, tamaño de la caja 41.00 mm de acero inoxidable, tamaño del pulso 206.70 mm de silicona, color verde oliva, pulso de 206.70 mm, resistencia al agua hasta 5 metros DETALLES Material Pulso : Silicona Color Pulso : Verde oliva Ancho pulso [mm] : 30.90 Largo pulso [mm] : 206.70 Color Bisel : Verde oliva, negro BezelMaterial : Metal Marca : Technomarine Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Gris, negro Ancho Caja [mm] : 41.00 ClaspType : Hebilla Cristal : Mineral Color : Verde oliva Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Nuevo Lite Material : Silicona MovementCaliber : VD54 MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 5 family : TF1264 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678475001_c28cf7de-1d24-4370-9fb2-4467cbccb71f.jpg?v=1776707352"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-tm-225109.png?v=1796076851",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-tm-225109.png?v=1796076854",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/lifestyle-tm-225109.png?v=1796076852",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-tm-225109.png?v=1796076857"
       ],
       "variantes": [
         {
@@ -322910,8 +322930,7 @@
         "SILICONA",
         "TMI",
         "TRITNITA",
-        "VD51",
-        "VUELTAPMED"
+        "VD51"
       ],
       "descripcion": ":description Quartz 50.5 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 50122 aviator para hombres, tamaño de la caja 50.5 mm de acero inoxidable, tamaño del pulso 202 mm de silicona, color blanco, pulso de 202 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Blanco Ancho pulso [mm] : 26 Largo pulso [mm] : 202 Color Bisel : Oro BezelMaterial : Metal Marca : INVICTA BuckleType : Hebilla Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 50.5 ClaspType : Hebilla Cristal : Flame Fusion ChronographFunction : 60 segundos Color : Blanco País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona MovementCaliber : VD51 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF10631 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -324732,8 +324751,10 @@
       ],
       "descripcion": "Reloj technomarine tm-221043 manta para hombres, tamaño de la caja 48 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color naranja, pulso de 210 mm, resistencia al agua hasta 200 metros Quartz 48 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine tm-221043 manta para hombres, tamaño de la caja 48 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color naranja, pulso de 210 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso Silicona Color Pulso Naranja Ancho pulso [mm] 31.00 Largo pulso [mm] 210 Color Bisel Bronce de cañón Marca Technomarine Material Caja Acero inoxidable Diseño Caja Circular Color Caja acero, titanio Ancho Caja [mm] 48 Cristal Mineral País Japón Tipo de Función Quartz Género Hombre Tipo Quartz Resistencia al Agua [m] 200 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/products/886678472055.jpg?v=1660067134",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/products/cajaTechnomarine_147b9e40-61f1-4003-8066-927d08f494a9.jpg?v=1660067134",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-221043.png?v=1796076641",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-221043.png?v=1796076646",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/221043-en-mu-eca.png?v=1796076643",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-221043.png?v=1796076642",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/products/cajaTechnomarine_202_421bfa41-08e7-4815-9a8f-e68f1cf1a583.jpg?v=1660067134"
       ],
       "variantes": [
@@ -325904,6 +325925,7 @@
         "HOMBRE",
         "INVICTA",
         "INVICTA SEA BASE MEN",
+        "MED",
         "MINERAL",
         "NO",
         "NONE",
@@ -325918,8 +325940,6 @@
         "SINGAPORE",
         "TMI",
         "TRANSPARENT",
-        "VUELTAP",
-        "VUELTAPMED",
         "WHITE"
       ],
       "descripcion": ":description Quartz 45 [mm] 50 [m] DESCRIPCIÓN Reloj invicta 50008 sea base para men, tamaño de la caja 45 mm de plastic, tamaño del pulso 220 mm de silicone, color white, pulso de 220 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Silicone Color Pulso : White Ancho pulso [mm] : 26 Largo pulso [mm] : 220 Color Bisel : Silver BezelMaterial : Brass Marca : INVICTA BuckleType : Buckle Calendario : None Material Caja : Plastic Diseño Caja : Circular Color Caja : Transparent Ancho Caja [mm] : 45 ClaspType : Buckle Cristal : Mineral ChronographFunction : None Color : White País : Singapore Género : Hombre Interchangeable : No LuminousColor : None LuminousMaterial : None Material : Silicone MovementCaliber : PC21 MovementComponents : Singapore MovementJewels : No SwissMade : No StoneType : None ShortDescription : INVICTA Sea Base Men 45mm Plastic Transparent Silver dial PC21 Quartz Tipo : Quartz Resistencia al Agua [m] : 50 family : PF22832 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -325938,7 +325958,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -329439,7 +329459,7 @@
           ],
           "precio": 529950.0,
           "precio_tachado": 1059900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -373021,8 +373041,7 @@
         "TITANIO",
         "TMI",
         "VD53",
-        "VERDE CLARO",
-        "VUELTAPMED"
+        "VERDE CLARO"
       ],
       "descripcion": ":description Quartz 50.00 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 49793 coalition forces para hombres, tamaño de la caja 50.00 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, acero inoxidable, color negro, dorado, pulso de 210 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona, acero inoxidable Color Pulso : Negro, dorado Ancho pulso [mm] : 24.00 Largo pulso [mm] : 210 Color Bisel : Oro BezelMaterial : Metal Marca : Invicta BuckleType : Hebilla Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Titanio, oro Ancho Caja [mm] : 50.00 ClaspType : Hebilla, Cristal : Mineral ChronographFunction : 30 minutos Color : Negro, dorado País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Verde claro LuminousMaterial : Nueva Lite Material : Silicona, acero inoxidable MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF23250 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -384255,8 +384274,7 @@
         "PARENT_4549526412721",
         "PLATEADO",
         "RELOJ CASIO PARA HOM",
-        "URBANEX",
-        "VUELTAP"
+        "URBANEX"
       ],
       "descripcion": ":description Análogo 44 [mm] 50 [m] DESCRIPCIÓN Reloj casio mtp-1302da-2a2vdf mtp1302da para hombre, tamaño de la caja 44 mm de acero inoxidable, tamaño del pulso 205 mm de acero inoxidable, color plateado, pulso de 205 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero Inoxidable Color Pulso : Plateado Ancho pulso [mm] : 15 Largo pulso [mm] : 205 Color Bisel : Celeste Marca : Casio Calendario : Cronógrafo Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Plateado Ancho Caja [mm] : 44 ClaspType : Hebilla Cristal : Mineral Color : Plateado País : China Tipo de Función : Cuarzo Género : Hombre Material : Acero Inoxidable MovementJewels : No SwissMade : No ShortDescription : Reloj Casio para hombre Tipo : Análogo Resistencia al Agua [m] : 50 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -384273,7 +384291,7 @@
           ],
           "precio": 249900.0,
           "precio_tachado": 439900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -387815,8 +387833,7 @@
         "QUARTZ",
         "RELOJES",
         "TMI",
-        "VD53",
-        "VUELTAPMED"
+        "VD53"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Quartz 48 [mm] 200 [m] DESCRIPCIÓN Reloj invicta 49831 pro diver para hombres, tamaño de la caja 48 mm de acero inoxidable, tamaño del pulso 215 mm de cuero, color azul, pulso de 215 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Cuero Color Pulso : Azul Ancho pulso [mm] : 26 Largo pulso [mm] : 215 Color Bisel : Negro BezelMaterial : Latón Marca : Invicta BuckleType : Hebilla Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro Ancho Caja [mm] : 48 ClaspType : Hebilla Cristal : Mineral ChronographFunction : 60 segundos Color : Azul País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Nueva luz Material : Cuero MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 200 family : PF22623 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -387834,7 +387851,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -388064,8 +388081,7 @@
         "SILICONA",
         "TMI",
         "TRITNITA",
-        "VD54",
-        "VUELTAPMED"
+        "VD54"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Quartz 52 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 49810 bolt para hombres, tamaño de la caja 52 mm de acero inoxidable, tamaño del pulso 200 mm de silicona, acero inoxidable, color marfil, acero, pulso de 200 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona, acero inoxidable Color Pulso : Marfil, acero Ancho pulso [mm] : 26 Largo pulso [mm] : 200 Color Bisel : Marfil BezelMaterial : Latón Marca : Invicta BuckleType : Hebilla Calendario : Ninguno Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero Ancho Caja [mm] : 52 ClaspType : Hebilla Cristal : Flame Fusion ChronographFunction : 60 segundos Color : Marfil, acero País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona, acero inoxidable MovementCaliber : VD54 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF21914 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -388083,7 +388099,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -395023,7 +395039,7 @@
           ],
           "precio": 164950.0,
           "precio_tachado": 379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -431537,7 +431553,7 @@
           ],
           "precio": 999950.0,
           "precio_tachado": 1999900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
