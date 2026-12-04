@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T06:16:45.646375+00:00",
+  "generado": "2026-12-04T07:50:40.605780+00:00",
   "total": 10000,
   "productos": [
     {
@@ -138,7 +138,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -538,7 +538,7 @@
           ],
           "precio": 399800.0,
           "precio_tachado": 399800.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -807,7 +807,7 @@
           ],
           "precio": 299800.0,
           "precio_tachado": 299800.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -1151,7 +1151,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -4581,7 +4581,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -5081,7 +5081,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -5154,7 +5154,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -5192,7 +5192,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -5343,7 +5343,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -5377,7 +5377,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -5416,7 +5416,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -7530,7 +7530,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -8636,7 +8636,7 @@
           ],
           "precio": 199950.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -8940,7 +8940,7 @@
           ],
           "precio": 199950.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -10031,7 +10031,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -11598,7 +11598,7 @@
           ],
           "precio": 1154950.0,
           "precio_tachado": 2309900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -12009,7 +12009,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -15355,7 +15355,7 @@
           ],
           "precio": 549900.0,
           "precio_tachado": 549900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -16121,7 +16121,7 @@
           ],
           "precio": 979930.0,
           "precio_tachado": 1399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -17818,7 +17818,7 @@
           ],
           "precio": 499950.0,
           "precio_tachado": 999900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -17888,7 +17888,7 @@
           ],
           "precio": 1179950.0,
           "precio_tachado": 2359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -17989,7 +17989,7 @@
           ],
           "precio": 399950.0,
           "precio_tachado": 799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -18121,7 +18121,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -18432,7 +18432,7 @@
           ],
           "precio": 4019950.0,
           "precio_tachado": 8039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -18629,7 +18629,7 @@
           ],
           "precio": 6029950.0,
           "precio_tachado": 12059900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -19519,7 +19519,7 @@
           ],
           "precio": 1579900.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -20566,7 +20566,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -21290,7 +21290,7 @@
           ],
           "precio": 509950.0,
           "precio_tachado": 1019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -21359,7 +21359,7 @@
           ],
           "precio": 1269950.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22002,7 +22002,7 @@
           ],
           "precio": 919950.0,
           "precio_tachado": 1839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22037,7 +22037,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22072,7 +22072,7 @@
           ],
           "precio": 3329950.0,
           "precio_tachado": 6659900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22322,7 +22322,7 @@
           ],
           "precio": 949950.0,
           "precio_tachado": 1899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22393,7 +22393,7 @@
           ],
           "precio": 769950.0,
           "precio_tachado": 1539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22567,7 +22567,7 @@
           ],
           "precio": 979950.0,
           "precio_tachado": 1959900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22638,7 +22638,7 @@
           ],
           "precio": 949950.0,
           "precio_tachado": 1899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22927,7 +22927,7 @@
           ],
           "precio": 1319950.0,
           "precio_tachado": 2639900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -22963,7 +22963,7 @@
           ],
           "precio": 809950.0,
           "precio_tachado": 1619900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -23253,7 +23253,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -23862,7 +23862,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -24834,7 +24834,7 @@
           ],
           "precio": 699930.0,
           "precio_tachado": 999900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -27068,7 +27068,7 @@
           ],
           "precio": 549900.0,
           "precio_tachado": 549900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -27410,7 +27410,7 @@
           ],
           "precio": 879950.0,
           "precio_tachado": 1759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -28109,7 +28109,7 @@
           ],
           "precio": 969950.0,
           "precio_tachado": 1939900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -28232,7 +28232,7 @@
           ],
           "precio": 919950.0,
           "precio_tachado": 1839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -28292,7 +28292,7 @@
           ],
           "precio": 829950.0,
           "precio_tachado": 1659900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -30130,7 +30130,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -30189,7 +30189,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -30498,7 +30498,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -33358,7 +33358,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -33469,7 +33469,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -33692,7 +33692,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -34822,7 +34822,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -34939,7 +34939,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -35053,7 +35053,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -35218,7 +35218,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -35273,7 +35273,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -35493,7 +35493,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -35549,7 +35549,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -35605,7 +35605,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -35826,7 +35826,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -35937,7 +35937,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -36155,7 +36155,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -36265,7 +36265,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -36600,7 +36600,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -36829,7 +36829,7 @@
           ],
           "precio": 1549950.0,
           "precio_tachado": 3099900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -37241,7 +37241,7 @@
           ],
           "precio": 879950.0,
           "precio_tachado": 1759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -38053,7 +38053,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -40285,7 +40285,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -40338,7 +40338,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -40934,7 +40934,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -40988,7 +40988,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -41042,7 +41042,7 @@
           ],
           "precio": 949950.0,
           "precio_tachado": 1899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -41146,7 +41146,7 @@
           ],
           "precio": 949950.0,
           "precio_tachado": 1899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -41198,7 +41198,7 @@
           ],
           "precio": 949950.0,
           "precio_tachado": 1899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -41251,7 +41251,7 @@
           ],
           "precio": 949950.0,
           "precio_tachado": 1899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -41588,7 +41588,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -41647,7 +41647,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -42104,7 +42104,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -44253,7 +44253,7 @@
           ],
           "precio": 1039950.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -45015,7 +45015,7 @@
           ],
           "precio": 879950.0,
           "precio_tachado": 1759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -45186,7 +45186,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -45297,7 +45297,7 @@
           ],
           "precio": 719950.0,
           "precio_tachado": 1439900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -45421,7 +45421,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -45482,7 +45482,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -45660,7 +45660,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -45809,7 +45809,7 @@
           ],
           "precio": 979950.0,
           "precio_tachado": 1959900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -46465,7 +46465,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -46795,7 +46795,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -46906,7 +46906,7 @@
           ],
           "precio": 1079950.0,
           "precio_tachado": 2159900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -46964,7 +46964,7 @@
           ],
           "precio": 1079950.0,
           "precio_tachado": 2159900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -47021,7 +47021,7 @@
           ],
           "precio": 1079950.0,
           "precio_tachado": 2159900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -49032,7 +49032,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -81015,7 +81015,7 @@
           ],
           "precio": 1319950.0,
           "precio_tachado": 2639900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -81241,7 +81241,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -86650,7 +86650,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -92193,7 +92193,7 @@
           ],
           "precio": 2129950.0,
           "precio_tachado": 4259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -98334,7 +98334,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -103588,7 +103588,7 @@
           ],
           "precio": 1445970.0,
           "precio_tachado": 4819900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -109549,7 +109549,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -109839,7 +109839,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -116499,7 +116499,7 @@
           ],
           "precio": 129900.0,
           "precio_tachado": 359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -116705,7 +116705,7 @@
           ],
           "precio": 129900.0,
           "precio_tachado": 359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -117146,7 +117146,7 @@
           ],
           "precio": 359900.0,
           "precio_tachado": 359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -117243,7 +117243,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -118437,7 +118437,7 @@
           ],
           "precio": 179900.0,
           "precio_tachado": 359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -119321,7 +119321,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -119853,7 +119853,7 @@
           ],
           "precio": 129900.0,
           "precio_tachado": 359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -119910,7 +119910,7 @@
           ],
           "precio": 179900.0,
           "precio_tachado": 359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -120633,7 +120633,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -120781,7 +120781,7 @@
           ],
           "precio": 799900.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -121620,7 +121620,7 @@
           ],
           "precio": 599900.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -121896,7 +121896,7 @@
           ],
           "precio": 979950.0,
           "precio_tachado": 1959900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -122981,7 +122981,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -123584,7 +123584,7 @@
           ],
           "precio": 1319950.0,
           "precio_tachado": 2639900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -123998,7 +123998,7 @@
           ],
           "precio": 1779950.0,
           "precio_tachado": 3559900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -124060,7 +124060,7 @@
           ],
           "precio": 619950.0,
           "precio_tachado": 1239900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -124566,7 +124566,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -124626,7 +124626,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -125202,7 +125202,7 @@
           ],
           "precio": 719940.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -126237,7 +126237,7 @@
           ],
           "precio": 712475.0,
           "precio_tachado": 2849900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -126294,7 +126294,7 @@
           ],
           "precio": 712475.0,
           "precio_tachado": 2849900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -126924,7 +126924,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -126981,7 +126981,7 @@
           ],
           "precio": 449975.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -127155,7 +127155,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -127271,7 +127271,7 @@
           ],
           "precio": 2749900.0,
           "precio_tachado": 2749900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -128141,7 +128141,7 @@
           ],
           "precio": 634975.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -130779,7 +130779,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -133512,7 +133512,7 @@
           ],
           "precio": 1064975.0,
           "precio_tachado": 4259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -134159,7 +134159,7 @@
           ],
           "precio": 1137475.0,
           "precio_tachado": 4549900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -134587,7 +134587,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -134827,7 +134827,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -136234,7 +136234,7 @@
           ],
           "precio": 1487475.0,
           "precio_tachado": 5949900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -138222,7 +138222,7 @@
           ],
           "precio": 2589950.0,
           "precio_tachado": 5179900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -139121,7 +139121,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -140576,7 +140576,7 @@
           ],
           "precio": 334975.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -143391,7 +143391,7 @@
           ],
           "precio": 221970.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -143690,7 +143690,7 @@
           ],
           "precio": 449970.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -146972,7 +146972,7 @@
           ],
           "precio": 509950.0,
           "precio_tachado": 1019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -149539,7 +149539,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -150375,7 +150375,7 @@
           ],
           "precio": 1864975.0,
           "precio_tachado": 7459900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -153142,7 +153142,7 @@
           ],
           "precio": 979950.0,
           "precio_tachado": 1959900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -153482,7 +153482,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -155673,7 +155673,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 649500.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -155926,7 +155926,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 649500.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -156241,7 +156241,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 649500.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -156385,7 +156385,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 649500.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -156537,7 +156537,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 649500.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -157032,7 +157032,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 649500.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -161814,7 +161814,7 @@
           ],
           "precio": 305970.0,
           "precio_tachado": 1019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -162791,7 +162791,7 @@
           ],
           "precio": 279975.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -162849,7 +162849,7 @@
           ],
           "precio": 279975.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -169561,7 +169561,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -169682,7 +169682,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -170369,7 +170369,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -172853,7 +172853,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -173925,7 +173925,7 @@
           ],
           "precio": 569950.0,
           "precio_tachado": 1139900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -174511,7 +174511,7 @@
           ],
           "precio": 1039950.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -177944,7 +177944,7 @@
           ],
           "precio": 1379950.0,
           "precio_tachado": 2759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -188591,7 +188591,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -188717,7 +188717,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -189889,7 +189889,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -190255,7 +190255,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -190444,7 +190444,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -190694,7 +190694,7 @@
           ],
           "precio": 1319950.0,
           "precio_tachado": 2639900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -190813,7 +190813,7 @@
           ],
           "precio": 919950.0,
           "precio_tachado": 1839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -191888,7 +191888,7 @@
           ],
           "precio": 759950.0,
           "precio_tachado": 1519900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -193124,7 +193124,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -193415,7 +193415,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -193889,7 +193889,7 @@
           ],
           "precio": 419900.0,
           "precio_tachado": 419900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -194279,7 +194279,7 @@
           ],
           "precio": 347970.0,
           "precio_tachado": 1159900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -194776,7 +194776,7 @@
           ],
           "precio": 1379950.0,
           "precio_tachado": 2759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -196008,7 +196008,7 @@
           ],
           "precio": 1129950.0,
           "precio_tachado": 2259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -196068,7 +196068,7 @@
           ],
           "precio": 1129950.0,
           "precio_tachado": 2259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -196193,7 +196193,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -197899,7 +197899,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -202140,7 +202140,7 @@
           ],
           "precio": 889975.0,
           "precio_tachado": 3559900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -203485,7 +203485,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -203610,7 +203610,7 @@
           ],
           "precio": 449970.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -205864,7 +205864,7 @@
           ],
           "precio": 449970.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -209606,7 +209606,7 @@
           ],
           "precio": 574975.0,
           "precio_tachado": 2299900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -209730,7 +209730,7 @@
           ],
           "precio": 449970.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -210401,7 +210401,7 @@
           ],
           "precio": 1199950.0,
           "precio_tachado": 2399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -211609,7 +211609,7 @@
           ],
           "precio": 1129950.0,
           "precio_tachado": 2259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -212943,7 +212943,7 @@
           ],
           "precio": 593970.0,
           "precio_tachado": 1979900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -213304,7 +213304,7 @@
           ],
           "precio": 473970.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -213609,7 +213609,7 @@
           ],
           "precio": 473970.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -215113,7 +215113,7 @@
           ],
           "precio": 2019900.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -215920,7 +215920,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -216160,7 +216160,7 @@
           ],
           "precio": 521970.0,
           "precio_tachado": 1739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -216402,7 +216402,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -218517,7 +218517,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -218874,7 +218874,7 @@
           ],
           "precio": 1029950.0,
           "precio_tachado": 2059900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -219110,7 +219110,7 @@
           ],
           "precio": 1029950.0,
           "precio_tachado": 2059900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -220464,7 +220464,7 @@
           ],
           "precio": 1029950.0,
           "precio_tachado": 2059900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -222568,7 +222568,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -223001,7 +223001,7 @@
           ],
           "precio": 1549950.0,
           "precio_tachado": 3099900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -225271,7 +225271,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -226283,7 +226283,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -226892,7 +226892,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -227259,7 +227259,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -227439,7 +227439,7 @@
           ],
           "precio": 449970.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -227626,7 +227626,7 @@
           ],
           "precio": 1549950.0,
           "precio_tachado": 3099900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -228540,7 +228540,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -228665,7 +228665,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -232914,7 +232914,7 @@
           ],
           "precio": 489950.0,
           "precio_tachado": 979900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -234531,7 +234531,7 @@
           ],
           "precio": 224975.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -236211,7 +236211,7 @@
           ],
           "precio": 1001970.0,
           "precio_tachado": 3339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -236268,7 +236268,7 @@
           ],
           "precio": 1412475.0,
           "precio_tachado": 5649900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -236634,7 +236634,7 @@
           ],
           "precio": 334975.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -239771,7 +239771,7 @@
           ],
           "precio": 2189950.0,
           "precio_tachado": 4379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -246239,7 +246239,7 @@
           ],
           "precio": 1899950.0,
           "precio_tachado": 3799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -263661,7 +263661,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -264037,7 +264037,7 @@
           ],
           "precio": 569940.0,
           "precio_tachado": 949900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -264196,7 +264196,7 @@
           ],
           "precio": 559930.0,
           "precio_tachado": 799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -264563,7 +264563,7 @@
           ],
           "precio": 569940.0,
           "precio_tachado": 949900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -265384,7 +265384,7 @@
           ],
           "precio": 623970.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -268269,7 +268269,7 @@
           ],
           "precio": 599940.0,
           "precio_tachado": 999900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -268482,7 +268482,7 @@
           ],
           "precio": 454930.0,
           "precio_tachado": 649900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -268801,7 +268801,7 @@
           ],
           "precio": 689940.0,
           "precio_tachado": 1149900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -269965,7 +269965,7 @@
           ],
           "precio": 689940.0,
           "precio_tachado": 1149900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -271110,7 +271110,7 @@
           ],
           "precio": 689940.0,
           "precio_tachado": 1149900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -307774,7 +307774,7 @@
           ],
           "precio": 2449900.0,
           "precio_tachado": 2449900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -314239,7 +314239,7 @@
           ],
           "precio": 129900.0,
           "precio_tachado": 129900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -314424,7 +314424,7 @@
           ],
           "precio": 369950.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -314534,7 +314534,7 @@
           ],
           "precio": 369950.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -315058,7 +315058,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -315181,7 +315181,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -315707,7 +315707,7 @@
           ],
           "precio": 1269950.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -315824,7 +315824,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -317292,7 +317292,7 @@
           ],
           "precio": 594930.0,
           "precio_tachado": 849900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -318750,7 +318750,7 @@
           ],
           "precio": 879950.0,
           "precio_tachado": 1759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -319352,7 +319352,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -319406,7 +319406,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -319768,7 +319768,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -320561,7 +320561,7 @@
           ],
           "precio": 1059950.0,
           "precio_tachado": 2119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -320879,7 +320879,7 @@
           ],
           "precio": 409950.0,
           "precio_tachado": 819900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -321515,7 +321515,7 @@
           ],
           "precio": 409950.0,
           "precio_tachado": 819900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -322365,7 +322365,7 @@
           ],
           "precio": 999900.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -322647,7 +322647,7 @@
           ],
           "precio": 599900.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -323640,7 +323640,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -323752,7 +323752,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -324690,7 +324690,7 @@
           ],
           "precio": 399950.0,
           "precio_tachado": 799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -325548,7 +325548,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -325658,7 +325658,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -326029,7 +326029,7 @@
           ],
           "precio": 1189930.0,
           "precio_tachado": 1699900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -326083,7 +326083,7 @@
           ],
           "precio": 1084930.0,
           "precio_tachado": 1549900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -326194,7 +326194,7 @@
           ],
           "precio": 1434930.0,
           "precio_tachado": 2049900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -326247,7 +326247,7 @@
           ],
           "precio": 599940.0,
           "precio_tachado": 999900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -328599,7 +328599,7 @@
           ],
           "precio": 5629950.0,
           "precio_tachado": 11259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -329727,7 +329727,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -329905,7 +329905,7 @@
           ],
           "precio": 969950.0,
           "precio_tachado": 1939900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -329960,7 +329960,7 @@
           ],
           "precio": 969950.0,
           "precio_tachado": 1939900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -330017,7 +330017,7 @@
           ],
           "precio": 1039950.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -330074,7 +330074,7 @@
           ],
           "precio": 1039950.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -330131,7 +330131,7 @@
           ],
           "precio": 1039950.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -330185,7 +330185,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -330405,7 +330405,7 @@
           ],
           "precio": 409950.0,
           "precio_tachado": 819900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -331447,7 +331447,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -331504,7 +331504,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -331788,7 +331788,7 @@
           ],
           "precio": 919950.0,
           "precio_tachado": 1839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -332022,7 +332022,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -332303,7 +332303,7 @@
           ],
           "precio": 449950.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -332586,7 +332586,7 @@
           ],
           "precio": 1609950.0,
           "precio_tachado": 3219900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -332698,7 +332698,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -332758,7 +332758,7 @@
           ],
           "precio": 1519950.0,
           "precio_tachado": 3039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -332874,7 +332874,7 @@
           ],
           "precio": 1379950.0,
           "precio_tachado": 2759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -332986,7 +332986,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -333042,7 +333042,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -333309,7 +333309,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -333528,7 +333528,7 @@
           ],
           "precio": 2589950.0,
           "precio_tachado": 5179900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -333636,7 +333636,7 @@
           ],
           "precio": 1174950.0,
           "precio_tachado": 1939900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -334719,7 +334719,7 @@
           ],
           "precio": 1269950.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -334898,7 +334898,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -334957,7 +334957,7 @@
           ],
           "precio": 569950.0,
           "precio_tachado": 1139900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -335151,7 +335151,7 @@
           ],
           "precio": 739950.0,
           "precio_tachado": 1479900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -335687,7 +335687,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -338536,7 +338536,7 @@
           ],
           "precio": 979950.0,
           "precio_tachado": 1959900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -339066,7 +339066,7 @@
           ],
           "precio": 1609950.0,
           "precio_tachado": 3219900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -339183,7 +339183,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -339547,7 +339547,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -340505,7 +340505,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -341197,7 +341197,7 @@
           ],
           "precio": 1079950.0,
           "precio_tachado": 2159900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -341433,7 +341433,7 @@
           ],
           "precio": 1779950.0,
           "precio_tachado": 3559900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -341657,7 +341657,7 @@
           ],
           "precio": 1039950.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -342199,7 +342199,7 @@
           ],
           "precio": 279900.0,
           "precio_tachado": 279900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -342488,7 +342488,7 @@
           ],
           "precio": 1099950.0,
           "precio_tachado": 2199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -342831,7 +342831,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -343250,7 +343250,7 @@
           ],
           "precio": 1129950.0,
           "precio_tachado": 2259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -343575,7 +343575,7 @@
           ],
           "precio": 1209950.0,
           "precio_tachado": 2419900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -344801,7 +344801,7 @@
           ],
           "precio": 5629950.0,
           "precio_tachado": 11259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -345220,7 +345220,7 @@
           ],
           "precio": 1289950.0,
           "precio_tachado": 2579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -345285,7 +345285,7 @@
           ],
           "precio": 1289950.0,
           "precio_tachado": 2579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -345401,7 +345401,7 @@
           ],
           "precio": 2929950.0,
           "precio_tachado": 5859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -345790,7 +345790,7 @@
           ],
           "precio": 179900.0,
           "precio_tachado": 359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -348027,7 +348027,7 @@
           ],
           "precio": 629930.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -349107,7 +349107,7 @@
           ],
           "precio": 689900.0,
           "precio_tachado": 689900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -351464,7 +351464,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -351576,7 +351576,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -351785,7 +351785,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -352576,7 +352576,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -353280,7 +353280,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -353649,7 +353649,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -354240,7 +354240,7 @@
           ],
           "precio": 1269950.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -354534,7 +354534,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -355320,7 +355320,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -355606,7 +355606,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -357256,7 +357256,7 @@
           ],
           "precio": 509950.0,
           "precio_tachado": 1019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -357315,7 +357315,7 @@
           ],
           "precio": 509950.0,
           "precio_tachado": 1019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -358881,7 +358881,7 @@
           ],
           "precio": 979950.0,
           "precio_tachado": 1959900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -358977,7 +358977,7 @@
           ],
           "precio": 289950.0,
           "precio_tachado": 579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -359150,7 +359150,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -359382,7 +359382,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -360576,7 +360576,7 @@
           ],
           "precio": 1729950.0,
           "precio_tachado": 3459900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -361271,7 +361271,7 @@
           ],
           "precio": 1269950.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -361334,7 +361334,7 @@
           ],
           "precio": 1269950.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -361822,7 +361822,7 @@
           ],
           "precio": 1779950.0,
           "precio_tachado": 3559900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -362871,7 +362871,7 @@
           ],
           "precio": 369950.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -363318,7 +363318,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -363541,7 +363541,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -363834,7 +363834,7 @@
           ],
           "precio": 1209950.0,
           "precio_tachado": 2419900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -364013,7 +364013,7 @@
           ],
           "precio": 569950.0,
           "precio_tachado": 1139900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -364070,7 +364070,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -364187,7 +364187,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -364309,7 +364309,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -364539,7 +364539,7 @@
           ],
           "precio": 1669950.0,
           "precio_tachado": 3339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -364778,7 +364778,7 @@
           ],
           "precio": 1269950.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -365860,7 +365860,7 @@
           ],
           "precio": 879950.0,
           "precio_tachado": 1759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -365912,7 +365912,7 @@
           ],
           "precio": 879950.0,
           "precio_tachado": 1759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -366829,7 +366829,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -366889,7 +366889,7 @@
           ],
           "precio": 869950.0,
           "precio_tachado": 1739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -367138,7 +367138,7 @@
           ],
           "precio": 969950.0,
           "precio_tachado": 1939900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -367256,7 +367256,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -371170,7 +371170,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -372105,7 +372105,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -372223,7 +372223,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -372684,7 +372684,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -373092,7 +373092,7 @@
           ],
           "precio": 449950.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -373598,7 +373598,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -373656,7 +373656,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -373771,7 +373771,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -374118,7 +374118,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -374175,7 +374175,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -374462,7 +374462,7 @@
           ],
           "precio": 429950.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -375021,7 +375021,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -375766,7 +375766,7 @@
           ],
           "precio": 1079950.0,
           "precio_tachado": 2159900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -376398,7 +376398,7 @@
           ],
           "precio": 609950.0,
           "precio_tachado": 1219900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -377678,7 +377678,7 @@
           ],
           "precio": 979950.0,
           "precio_tachado": 1959900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -377895,7 +377895,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -378129,7 +378129,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -378774,7 +378774,7 @@
           ],
           "precio": 1269950.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -379014,7 +379014,7 @@
           ],
           "precio": 369950.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -379286,7 +379286,7 @@
           ],
           "precio": 369950.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -379856,7 +379856,7 @@
           ],
           "precio": 849950.0,
           "precio_tachado": 1699900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -380213,7 +380213,7 @@
           ],
           "precio": 849950.0,
           "precio_tachado": 1699900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -380326,7 +380326,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -382753,7 +382753,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -387656,7 +387656,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -387970,7 +387970,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -388452,7 +388452,7 @@
           ],
           "precio": 509950.0,
           "precio_tachado": 1019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -389288,7 +389288,7 @@
           ],
           "precio": 449950.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -389583,7 +389583,7 @@
           ],
           "precio": 449950.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -389760,7 +389760,7 @@
           ],
           "precio": 449950.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -389820,7 +389820,7 @@
           ],
           "precio": 449950.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -389938,7 +389938,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -390493,7 +390493,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -390925,7 +390925,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -391223,7 +391223,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -391652,7 +391652,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -391778,7 +391778,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -392088,7 +392088,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -392331,7 +392331,7 @@
           ],
           "precio": 399950.0,
           "precio_tachado": 799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -392875,7 +392875,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -394936,7 +394936,7 @@
           ],
           "precio": 329900.0,
           "precio_tachado": 329900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -397149,7 +397149,7 @@
           ],
           "precio": 699930.0,
           "precio_tachado": 999900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -400336,7 +400336,7 @@
           ],
           "precio": 399900.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -401676,7 +401676,7 @@
           ],
           "precio": 734930.0,
           "precio_tachado": 1049900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -402014,7 +402014,7 @@
           ],
           "precio": 1109940.0,
           "precio_tachado": 1849900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -402071,7 +402071,7 @@
           ],
           "precio": 929940.0,
           "precio_tachado": 1549900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -402240,7 +402240,7 @@
           ],
           "precio": 839940.0,
           "precio_tachado": 1399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -402353,7 +402353,7 @@
           ],
           "precio": 1409940.0,
           "precio_tachado": 2349900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -402635,7 +402635,7 @@
           ],
           "precio": 1644930.0,
           "precio_tachado": 2349900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -403655,7 +403655,7 @@
           ],
           "precio": 539950.0,
           "precio_tachado": 1079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -411837,7 +411837,7 @@
           ],
           "precio": 549900.0,
           "precio_tachado": 1409900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -427770,7 +427770,7 @@
           ],
           "precio": 1549950.0,
           "precio_tachado": 3099900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -427945,7 +427945,7 @@
           ],
           "precio": 2009950.0,
           "precio_tachado": 4019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -428255,7 +428255,7 @@
           ],
           "precio": 969950.0,
           "precio_tachado": 1939900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -429405,7 +429405,7 @@
           ],
           "precio": 479970.0,
           "precio_tachado": 1599900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -430031,7 +430031,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -430661,7 +430661,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -431681,7 +431681,7 @@
           ],
           "precio": 4139950.0,
           "precio_tachado": 8279900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -431743,7 +431743,7 @@
           ],
           "precio": 5629950.0,
           "precio_tachado": 11259900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -432885,7 +432885,7 @@
           ],
           "precio": 1379950.0,
           "precio_tachado": 2759900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -433299,7 +433299,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -433657,7 +433657,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -434960,7 +434960,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -435019,7 +435019,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -435366,7 +435366,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -435655,7 +435655,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -436054,7 +436054,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -437033,7 +437033,7 @@
           ],
           "precio": 609950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -437436,7 +437436,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -437848,7 +437848,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -438214,7 +438214,7 @@
           ],
           "precio": 514950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -438441,7 +438441,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -438498,7 +438498,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -438725,7 +438725,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -439067,7 +439067,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -439578,7 +439578,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -439862,7 +439862,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -439919,7 +439919,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -441478,7 +441478,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -442272,7 +442272,7 @@
           ],
           "precio": 739950.0,
           "precio_tachado": 1479900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -442782,7 +442782,7 @@
           ],
           "precio": 1589950.0,
           "precio_tachado": 3179900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -443099,7 +443099,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -443161,7 +443161,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -443460,7 +443460,7 @@
           ],
           "precio": 919950.0,
           "precio_tachado": 1839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -443877,7 +443877,7 @@
           ],
           "precio": 1549950.0,
           "precio_tachado": 3099900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -448005,7 +448005,7 @@
           ],
           "precio": 1439950.0,
           "precio_tachado": 2879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -449123,7 +449123,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -450771,7 +450771,7 @@
           ],
           "precio": 989950.0,
           "precio_tachado": 1979900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -451272,7 +451272,7 @@
           ],
           "precio": 1469950.0,
           "precio_tachado": 2939900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -451341,7 +451341,7 @@
           ],
           "precio": 1469950.0,
           "precio_tachado": 2939900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -451525,7 +451525,7 @@
           ],
           "precio": 1779950.0,
           "precio_tachado": 3559900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -451587,7 +451587,7 @@
           ],
           "precio": 1779950.0,
           "precio_tachado": 3559900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -451835,7 +451835,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 979900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -453991,7 +453991,7 @@
           ],
           "precio": 1199900.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -457546,7 +457546,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -458816,7 +458816,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -458881,7 +458881,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -459567,7 +459567,7 @@
           ],
           "precio": 1009950.0,
           "precio_tachado": 2019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -461788,7 +461788,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -467184,7 +467184,7 @@
           ],
           "precio": 1209950.0,
           "precio_tachado": 2419900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -472946,7 +472946,7 @@
           ],
           "precio": 317970.0,
           "precio_tachado": 1059900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -478335,7 +478335,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -478406,7 +478406,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -481444,7 +481444,7 @@
           ],
           "precio": 739950.0,
           "precio_tachado": 1479900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -483188,7 +483188,7 @@
           ],
           "precio": 521970.0,
           "precio_tachado": 1739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -486611,7 +486611,7 @@
           ],
           "precio": 1099950.0,
           "precio_tachado": 2199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -487536,7 +487536,7 @@
           ],
           "precio": 1149975.0,
           "precio_tachado": 4599900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -495027,7 +495027,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -501025,7 +501025,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -501092,7 +501092,7 @@
           ],
           "precio": 669950.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -501860,7 +501860,7 @@
           ],
           "precio": 503970.0,
           "precio_tachado": 1679900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -502513,7 +502513,7 @@
           ],
           "precio": 1779950.0,
           "precio_tachado": 3559900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -503833,7 +503833,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -505896,7 +505896,7 @@
           ],
           "precio": 623970.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -507104,7 +507104,7 @@
           ],
           "precio": 649950.0,
           "precio_tachado": 1299900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -507791,7 +507791,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -510229,7 +510229,7 @@
           ],
           "precio": 4624975.0,
           "precio_tachado": 18499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -517165,7 +517165,7 @@
           ],
           "precio": 419950.0,
           "precio_tachado": 839900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -517867,7 +517867,7 @@
           ],
           "precio": 274975.0,
           "precio_tachado": 859900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -522372,7 +522372,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -523220,7 +523220,7 @@
           ],
           "precio": 619950.0,
           "precio_tachado": 1239900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -523938,7 +523938,7 @@
           ],
           "precio": 593970.0,
           "precio_tachado": 1979900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -524263,7 +524263,7 @@
           ],
           "precio": 3729950.0,
           "precio_tachado": 7459900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -525561,7 +525561,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -527848,7 +527848,7 @@
           ],
           "precio": 579950.0,
           "precio_tachado": 1159900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -528350,7 +528350,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -531793,7 +531793,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -531923,7 +531923,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -532181,7 +532181,7 @@
           ],
           "precio": 519950.0,
           "precio_tachado": 1039900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -535775,7 +535775,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -537192,7 +537192,7 @@
           ],
           "precio": 579950.0,
           "precio_tachado": 1159900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -538925,7 +538925,7 @@
           ],
           "precio": 3994950.0,
           "precio_tachado": 7989900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -541708,7 +541708,7 @@
           ],
           "precio": 401970.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -542623,7 +542623,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 739900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -543005,7 +543005,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -544222,7 +544222,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -545709,7 +545709,7 @@
           ],
           "precio": 1512475.0,
           "precio_tachado": 6049900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -548143,7 +548143,7 @@
           ],
           "precio": 619950.0,
           "precio_tachado": 1239900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -551892,7 +551892,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -552280,7 +552280,7 @@
           ],
           "precio": 1019900.0,
           "precio_tachado": 1019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -552342,7 +552342,7 @@
           ],
           "precio": 275970.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -552535,7 +552535,7 @@
           ],
           "precio": 1019900.0,
           "precio_tachado": 1019900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -552873,7 +552873,7 @@
           ],
           "precio": 619950.0,
           "precio_tachado": 1239900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -553064,7 +553064,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -553319,7 +553319,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -553574,7 +553574,7 @@
           ],
           "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
