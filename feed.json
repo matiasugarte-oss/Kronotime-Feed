@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T10:10:04.426586+00:00",
+  "generado": "2026-12-05T11:08:45.178274+00:00",
   "total": 10000,
   "productos": [
     {
@@ -348052,7 +348052,7 @@
           ],
           "precio": 629930.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
