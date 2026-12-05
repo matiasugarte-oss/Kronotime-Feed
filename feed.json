@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T13:21:31.855922+00:00",
+  "generado": "2026-12-05T14:58:32.888760+00:00",
   "total": 10000,
   "productos": [
     {
@@ -144952,6 +144952,7 @@
         "SILICONA",
         "TMI",
         "TRITNITA",
+        "URBANEX",
         "VH63"
       ],
       "descripcion": ":description Quartz 50 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 30112 pro diver para hombres, tamaño de la caja 50 mm de acero inoxidable, tamaño del pulso 185 mm de silicona, color negro, pulso de 185 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Negro Ancho pulso [mm] : 26 Largo pulso [mm] : 185 Color Bisel : Gris BezelMaterial : Metal Marca : Invicta BuckleType : Hebilla Calendario : Ninguno Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Bronce metálico Ancho Caja [mm] : 50 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : 60 segundos Color : Negro País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona MovementCaliber : VH63 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF10577 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -180364,8 +180365,7 @@
         "NEGRO",
         "NO",
         "PARENT_3750007032166",
-        "PLATEADO",
-        "URBANEX"
+        "PLATEADO"
       ],
       "descripcion": ":description Análogo 42 [mm] 30 [m] DESCRIPCIÓN Reloj curren kree4201 8490 para hombre, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 220 mm de acero inoxidable, color plateado, pulso de 220 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Acero Inoxidable Color Pulso : Plateado Ancho pulso [mm] : 20 Largo pulso [mm] : 220 Color Bisel : Negro Marca : Curren Calendario : Cronógrafo Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Plateado Ancho Caja [mm] : 42 ClaspType : Desplegable Cristal : Mineral Color : Plateado País : China Tipo de Función : Cuarzo Género : Hombre Material : Acero Inoxidable MovementJewels : No SwissMade : No ShortDescription : Este es el reloj Curren 8490, un modelo cronógrafo con un diseño robusto caracterizado por su caja de aleación plateada y un bisel negro integrado que le da un aspecto deportivo y moderno. Tipo : Análogo Resistencia al Agua [m] : 30 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -180385,7 +180385,7 @@
           ],
           "precio": 129900.0,
           "precio_tachado": 359900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -371093,9 +371093,9 @@
           "opciones_nombres": [
             "Title"
           ],
-          "precio": 179955.0,
+          "precio": 199950.0,
           "precio_tachado": 399900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
