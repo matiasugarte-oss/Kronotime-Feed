@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T19:10:20.473097+00:00",
+  "generado": "2026-12-06T20:07:53.752415+00:00",
   "total": 10000,
   "productos": [
     {
@@ -1192,7 +1192,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 859900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -21174,7 +21174,8 @@
         "enviogratistag",
         "INVICTA",
         "MED",
-        "SPECIALTY"
+        "SPECIALTY",
+        "VUELTAPMED"
       ],
       "descripcion": ":description Quartz 4234 [mm] 50 [m] DESCRIPCIÓN Reloj invicta 49958 specialty para señora, caballeros, tamaño de la caja 4234 mm de acero inoxidable, tamaño del pulso 179.174 mm de acero inoxidable, color oro, acero, pulso de 179.174 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro, acero Ancho pulso [mm] : 2016 Largo pulso [mm] : 179.174 Color Bisel : Negro BezelMaterial : Latón Marca : Invicta BuckleType : Botón de plegado Calendario : Fecha, día Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro Ancho Caja [mm] : 4234 ClaspType : Botón pulsador Cristal : Mineral ChronographFunction : 24 horas Color : Oro, acero País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Acero inoxidable MovementCaliber : VX3J MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 50 family : PF22821S Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -148877,7 +148878,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -180534,7 +180535,6 @@
         "PARENT_3750007032135",
         "RELOJ DE PULSERA CUR",
         "SILICONA",
-        "URBANEX",
         "VERDE"
       ],
       "descripcion": ":description Análogo 44 [mm] 30 [m] DESCRIPCIÓN Reloj curren kree4404 8489 para hombre, tamaño de la caja 44 mm de acero inoxidable, tamaño del pulso 220 mm de silicona, color verde, pulso de 220 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Silicona Color Pulso : Verde Ancho pulso [mm] : 20 Largo pulso [mm] : 220 Color Bisel : Dorado Marca : Curren Calendario : Cronógrafo Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Negro Ancho Caja [mm] : 44 ClaspType : Hebilla Cristal : Mineral Color : Verde País : China Tipo de Función : Cuarzo Género : Hombre Material : Silicona MovementJewels : No SwissMade : No ShortDescription : Reloj de pulsera CURREN de lujo para hombre, cronógrafo deportivo, resistente al agua, relojes luminosos con fecha para hombre, Reloj informal de cuarzo de silicona para hombre Tipo : Análogo Resistencia al Agua [m] : 30 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -180555,7 +180555,7 @@
           ],
           "precio": 149900.0,
           "precio_tachado": 379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -225583,6 +225583,7 @@
         "HOMBRE",
         "JAPON",
         "MADREPERLA",
+        "MED",
         "MINERAL",
         "NEGRO",
         "NINGUNO",
@@ -225598,9 +225599,7 @@
         "TMI",
         "URBANEX",
         "VD55",
-        "VERDE",
-        "VUELTAP",
-        "VUELTAPMED"
+        "VERDE"
       ],
       "descripcion": "Reloj technomarine número de serie 124030 cruise para hombres, tamaño de la caja 434343 mm de acero inoxidable, tamaño del pulso 220220220 mm de silicona, silicona, silicona, color negro, blanco, verde, pulso de 220220220 mm, resistencia al agua hasta 100 metros Quartz 434343 [mm] 100 [m] DESCRIPCIÓN Reloj technomarine número de serie 124030 cruise para hombres, tamaño de la caja 434343 mm de acero inoxidable, tamaño del pulso 220220220 mm de silicona, silicona, silicona, color negro, blanco, verde, pulso de 220220220 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona, silicona, silicona Color Pulso : Negro, blanco, verde Ancho pulso [mm] : 27.527.527.5 Largo pulso [mm] : 220220220 Color Bisel : Negro BezelMaterial : Madreperla Marca : Technomarine Calendario : Ninguno Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 434343 ClaspType : Hebilla, hebilla, hebilla Cristal : Mineral ChronographFunction : 60 segundos Color : Negro, blanco, verde País : Japón Tipo de Función : Quartz Género : Hombre LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Silicona, silicona, silicona MovementCaliber : VD55 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 serie : Original family : TF1152 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -329863,7 +329862,6 @@
         "PULSADOR",
         "QUARTZ",
         "TMI",
-        "URBANEX",
         "VH63"
       ],
       "descripcion": ":description Quartz 38 [mm] 50 [m] DESCRIPCIÓN Reloj invicta 50108 angel para dama, tamaño de la caja 38 mm de acero inoxidable, tamaño del pulso 181 mm de acero inoxidable, color acero, pulso de 181 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Acero Ancho pulso [mm] : 18 Largo pulso [mm] : 181 Color Bisel : Plata BezelMaterial : Latón Marca : INVICTA BuckleType : Botón pulsador plegable Calendario : Fecha, día Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero Ancho Caja [mm] : 38 ClaspType : Pulsador Cristal : Mineral ChronographFunction : 24 horas Color : Acero País : Japón Tipo de Función : Quartz Género : Mujer Interchangeable : No LuminousColor : Blanco LuminousMaterial : Nueva Lite Material : Acero inoxidable MovementCaliber : VH63 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Cristal, cristal Tipo : Quartz Resistencia al Agua [m] : 50 stones : Crystal, Crystal family : PF22875 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -448267,9 +448265,7 @@
         "SILICONA",
         "TMI",
         "URBANEX",
-        "VD57",
-        "VUELTAP",
-        "VUELTAPMED"
+        "VD57"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Quartz 50 [mm] 200 [m] DESCRIPCIÓN Reloj invicta 47257 ocean voyage para hombres, tamaño de la caja 50 mm de acero inoxidable, tamaño del pulso 216 mm de silicona, color azul, pulso de 216 mm, resistencia al agua hasta 200 metros DETALLES Garantía : 3 años maquinaria y 3 años batería Material Pulso : Silicona Color Pulso : Azul Ancho pulso [mm] : 24 Largo pulso [mm] : 216 Color Bisel : Negro Garantía : 3 años maquinaria y 3 años batería BezelMaterial : Latón Marca : Invicta BuckleType : Hebilla Garantía : 3 años maquinaria y 3 años batería Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero Ancho Caja [mm] : 50 ClaspType : Hebilla Cristal : Mineral ChronographFunction : 12 horas Color : Azul País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco Garantía : 3 años maquinaria y 3 años batería LuminousMaterial : Nueva Lite Garantía : 3 años maquinaria y 3 años batería Material : Silicona MovementCaliber : VD57 MovementComponents : Japón MovementJewels : No SwissMade : No Tipo : Quartz Resistencia al Agua [m] : 200 serie : - family : PF21009 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
