@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T01:59:39.376707+00:00",
+  "generado": "2026-12-10T03:56:02.867811+00:00",
   "total": 10000,
   "productos": [
     {
@@ -21866,8 +21866,7 @@
         "INVICTA",
         "SPECIALTY",
         "URBANEX",
-        "VUELTAP",
-        "VUELTAPMED"
+        "VUELTAP"
       ],
       "descripcion": ":description Quartz 40 [mm] 50 [m] DESCRIPCIÓN Reloj invicta 43934 specialty para hombres, tamaño de la caja 40 mm de acero inoxidable, tamaño del pulso 210 mm de acero inoxidable, color acero, pulso de 210 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Acero Ancho pulso [mm] : 20 Largo pulso [mm] : 210 Color Bisel : Negro BezelMaterial : Metal Marca : Invicta BuckleType : Doblar Calendario : Fecha, día Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero Ancho Caja [mm] : 40 ClaspType : Doblar Cristal : Mineral ChronographFunction : Ninguno Color : Acero País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Acero inoxidable MovementCaliber : VX44 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 50 family : PF18895 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -145422,8 +145421,7 @@
         "SEGURIDAD AL DOBLAR",
         "TMI",
         "TRITNITE",
-        "URBANEX",
-        "VUELTAP"
+        "URBANEX"
       ],
       "descripcion": ":description Quartz 43 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 30023 pro diver para hombres, tamaño de la caja 43 mm de acero inoxidable, tamaño del pulso 185 mm de acero inoxidable, color oro, acero, pulso de 185 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro, acero Ancho pulso [mm] : 22 Largo pulso [mm] : 185 Color Bisel : Negro BezelMaterial : Metal Marca : Invicta BuckleType : Seguridad al doblar Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro Ancho Caja [mm] : 43 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : Ninguno Color : Oro, acero País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Tritnite Material : Acero inoxidable MovementCaliber : PC32 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF12800 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -322209,7 +322207,7 @@
           ],
           "precio": 999900.0,
           "precio_tachado": 2539900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
