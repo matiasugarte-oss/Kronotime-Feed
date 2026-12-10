@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T16:51:31.941653+00:00",
+  "generado": "2026-12-10T18:40:10.362319+00:00",
   "total": 10000,
   "productos": [
     {
@@ -81,6 +81,7 @@
       "marca": "HUGO BOSS",
       "tipo": "RELOJES",
       "tags": [
+        "BOSS",
         "EnviogratisTag",
         "GRAND PRIX VITESSE",
         "HUGO BOSS"
@@ -15601,6 +15602,7 @@
       "marca": "BOSS",
       "tipo": "RELOJES",
       "tags": [
+        "BOSS",
         "CHESWICK",
         "EnviogratisTag",
         "HUGO BOSS"
@@ -15636,6 +15638,7 @@
       "marca": "BOSS",
       "tipo": "RELOJES",
       "tags": [
+        "BOSS",
         "CHESWICK",
         "EnviogratisTag",
         "HUGO BOSS",
@@ -16033,6 +16036,7 @@
       "marca": "BOSS",
       "tipo": "RELOJES",
       "tags": [
+        "BOSS",
         "EnviogratisTag",
         "GRAND PRIX",
         "HUGO BOSS",
@@ -16068,6 +16072,7 @@
       "marca": "HUGO BOSS",
       "tipo": "RELOJES",
       "tags": [
+        "BOSS",
         "EnviogratisTag",
         "HUGO BOSS",
         "TYLER",
@@ -16104,6 +16109,7 @@
       "marca": "HUGO BOSS",
       "tipo": "RELOJES",
       "tags": [
+        "BOSS",
         "EnviogratisTag",
         "HUGO BOSS",
         "TYLER"
@@ -21083,7 +21089,8 @@
         "INVICTA",
         "MED",
         "SPECIALTY",
-        "URBANEX"
+        "URBANEX",
+        "VUELTAPMED"
       ],
       "descripcion": ":description Quartz 4234 [mm] 50 [m] DESCRIPCIÓN Reloj invicta 49959 specialty para señora, caballeros, tamaño de la caja 4234 mm de acero inoxidable, tamaño del pulso 179.174 mm de acero inoxidable, color oro, pulso de 179.174 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro Ancho pulso [mm] : 2016 Largo pulso [mm] : 179.174 Color Bisel : Negro BezelMaterial : Latón Marca : Invicta BuckleType : Botón de plegado Calendario : Fecha, día Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 4234 ClaspType : Botón pulsador Cristal : Mineral ChronographFunction : 24 horas Color : Oro País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Acero inoxidable MovementCaliber : VX3J MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 50 family : PF22821S Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -145418,8 +145425,7 @@
         "SEGURIDAD AL DOBLAR",
         "TMI",
         "TRITNITE",
-        "URBANEX",
-        "VUELTAP"
+        "URBANEX"
       ],
       "descripcion": ":description Quartz 43 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 30023 pro diver para hombres, tamaño de la caja 43 mm de acero inoxidable, tamaño del pulso 185 mm de acero inoxidable, color oro, acero, pulso de 185 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro, acero Ancho pulso [mm] : 22 Largo pulso [mm] : 185 Color Bisel : Negro BezelMaterial : Metal Marca : Invicta BuckleType : Seguridad al doblar Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro Ancho Caja [mm] : 43 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : Ninguno Color : Oro, acero País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Tritnite Material : Acero inoxidable MovementCaliber : PC32 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF12800 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -154644,6 +154650,7 @@
       "tags": [
         "1580144M",
         "ACERO INOXIDABLE",
+        "BOSS",
         "HOMBRE",
         "HUGO BOSS",
         "PARENT_7613272428613",
@@ -154800,6 +154807,7 @@
         "1580319",
         "56",
         "ACERO INOXIDABLE",
+        "BOSS",
         "DORADO",
         "HOMBRE",
         "HUGO BOSS",
@@ -154842,6 +154850,7 @@
         "1580356",
         "56",
         "ACERO INOXIDABLE",
+        "BOSS",
         "HOMBRE",
         "HUGO BOSS",
         "NEGRO",
@@ -154886,6 +154895,7 @@
         "24",
         "61",
         "ACERO INOXIDABLE",
+        "BOSS",
         "HOMBRE",
         "HUGO BOSS",
         "PARENT_7613272495257",
@@ -155405,6 +155415,7 @@
         "046",
         "1580507M",
         "ACERO INOXIDABLE",
+        "BOSS",
         "DORADO",
         "HOMBRE",
         "HUGO BOSS",
@@ -277391,7 +277402,7 @@
           ],
           "precio": 59900.0,
           "precio_tachado": 119900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -478506,8 +478517,7 @@
         "TRITNITE",
         "URBANEX",
         "VD57",
-        "VUELTAP",
-        "VUELTAPMED"
+        "VUELTAP"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Cuarzo 45 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 22413 pro diver para hombre, tamaño de la caja 45 mm de acero inoxidable, tamaño del pulso 195 mm de acero inoxidable, color acero, pulso de 195 mm, resistencia al agua hasta 100 metros DETALLES Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material Pulso : Acero Inoxidable Color Pulso : Acero Ancho pulso [mm] : 22 Largo pulso [mm] : 195 Color Bisel : Azul Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería BezelMaterial : Metal Marca : INVICTA BuckleType : Diver Calendario : Fecha Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero inoxidable Ancho Caja [mm] : 45 ClaspType : La seguridad Cristal : Flame Fusion ChronographFunction : 60 segundos Color : Acero País : Japón Tipo de Función : Cuarzo Género : Hombre Interchangeable : No LuminousColor : Blanco Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería LuminousMaterial : Tritnite Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material : Acero Inoxidable MovementCaliber : VD57 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguna Tipo : Cuarzo Resistencia al Agua [m] : 100 serie : SCUBA family : PF6948 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
