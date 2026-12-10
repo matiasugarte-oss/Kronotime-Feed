@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T20:39:17.612427+00:00",
+  "generado": "2026-12-10T22:30:31.820070+00:00",
   "total": 10000,
   "productos": [
     {
@@ -139,7 +139,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -8709,7 +8709,7 @@
           ],
           "precio": 199950.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -11907,6 +11907,7 @@
         "STAINLESS STEEL",
         "STEEL",
         "TMI",
+        "URBANEX",
         "VD74",
         "WHITE"
       ],
@@ -11928,7 +11929,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -18840,9 +18841,7 @@
       "tags": [
         "EnviogratisTag",
         "INVICTA",
-        "SPEEDWAY",
-        "URBANEX",
-        "VUELTAP"
+        "SPEEDWAY"
       ],
       "descripcion": ":description Quartz 44 [mm] 50 [m] DESCRIPCIÓN Reloj invicta 50703 speedway para men, tamaño de la caja 44 mm de stainless steel, tamaño del pulso 215 mm de silicone, color black, pulso de 215 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Silicone Color Pulso : Black Ancho pulso [mm] : 29 Largo pulso [mm] : 215 Color Bisel : Black BezelMaterial : Brass Marca : INVICTA BuckleType : Buckle Calendario : Date, Day Material Caja : Stainless Steel Diseño Caja : Circular Color Caja : Gold Ancho Caja [mm] : 44 ClaspType : Regular Cristal : Mineral ChronographFunction : 24 Hour Color : Black País : Japan Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : White LuminousMaterial : New Lite Material : Silicone MovementCaliber : VH67 MovementComponents : Japan MovementJewels : No SwissMade : No StoneType : None ShortDescription : Invicta Speedway Men 44mm Gold Tone Case Black Brass Dial Black Band Quartz Tipo : Quartz Resistencia al Agua [m] : 50 family : PF23655 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -19242,7 +19241,9 @@
       ],
       "descripcion": ":description Quartz 42 [mm] 200 [m] DESCRIPCIÓN Reloj technomarine tm 219033 manta para hombres, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 200 mm de silicona, color negro, pulso de 200 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Silicona Color Pulso : Negro Ancho pulso [mm] : 22 Largo pulso [mm] : 200 Color Bisel : Plata BezelMaterial : Metal Marca : Technomarine Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro Ancho Caja [mm] : 42 ClaspType : Regular Cristal : Sapphire ChronographFunction : 60 minutos Color : Negro País : Japón Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Tritnite Material : Silicona MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 200 serie : Ray family : TF0801 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678943944_d68aabba-9280-47fb-a68b-936d93437060.jpg?v=1792098781"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-technomarine-219033.png?v=1796936682",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-technomarine-219033.png?v=1796936688",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/technomarine-219033-en-la-playa.png?v=1796936687"
       ],
       "variantes": [
         {
@@ -20847,7 +20848,7 @@
       "product_id": 15428301652332,
       "handle": "reloj-para-hombre-invicta-pro-diver-inv50112-plateado",
       "url": "https://kronotime.com/products/reloj-para-hombre-invicta-pro-diver-inv50112-plateado",
-      "nombre": "RELOJ  PARA HOMBRE INVICTA PRO DIVER INV50112 - PLATEADO",
+      "nombre": "RELOJ  PARA HOMBRE INVICTA PRO DIVER 50112 - PLATEADO",
       "marca": "INVICTA",
       "tipo": "RELOJES",
       "tags": [
@@ -21094,7 +21095,6 @@
         "INVICTA",
         "MED",
         "SPECIALTY",
-        "URBANEX",
         "VUELTAPMED"
       ],
       "descripcion": ":description Quartz 4234 [mm] 50 [m] DESCRIPCIÓN Reloj invicta 49959 specialty para señora, caballeros, tamaño de la caja 4234 mm de acero inoxidable, tamaño del pulso 179.174 mm de acero inoxidable, color oro, pulso de 179.174 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro Ancho pulso [mm] : 2016 Largo pulso [mm] : 179.174 Color Bisel : Negro BezelMaterial : Latón Marca : Invicta BuckleType : Botón de plegado Calendario : Fecha, día Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro Ancho Caja [mm] : 4234 ClaspType : Botón pulsador Cristal : Mineral ChronographFunction : 24 horas Color : Oro País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Acero inoxidable MovementCaliber : VX3J MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 50 family : PF22821S Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -23874,8 +23874,7 @@
         "gafas Technomarine",
         "MED",
         "TECHNOMARINE",
-        "TMEW008",
-        "URBANEX"
+        "TMEW008"
       ],
       "descripcion": ":description :Type :CaseSize [mm] :WaterResistance [m] DESCRIPCIÓN Gafas technomarine color azul para unisex protección uv100 lente en policarbonato azul de 55 rectangular DETALLES Marca : technomarine Ancho del puente [mm] : 18 País : china Color : azul Material del Marco : acetato Color del Marco : azul Diseño del Marco : rectangular Género : Unisex Material del Lente : policarbonato Color del Lente : azul Ancho del Lente [mm] : 55 Material : acetato Name : lentes de sol technomarine tmew008-03 azul Polarizado : no ShortDescription : lentes de sol technomarine tmew008-03, unisex, montura acetato color azul, lente cuadrado azul, protección uv400 Largo de las patillas [mm] : 140 Color de las patillas : azul Protección UV : uv100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -39948,10 +39947,10 @@
       ],
       "descripcion": ":description Análogo 40 [mm] 50 [m] DESCRIPCIÓN Reloj tommy hilfiger 1710749 tommy hilfiger para hombre, tamaño de la caja 40 mm de acero inoxidable, tamaño del pulso 210 mm de acero inoxidable, color plateado, pulso de 210 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero Inoxidable Color Pulso : Plateado Ancho pulso [mm] : 21 Largo pulso [mm] : 210 Color Bisel : Negro Marca : Tommy Hilfiger Calendario : No Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Plateado Ancho Caja [mm] : 40 ClaspType : Desplegable Cristal : Mineral Color : Plateado País : China Tipo de Función : Cuarzo Género : Hombre Material : Acero Inoxidable MovementJewels : No SwissMade : No ShortDescription : Reloj Tommy Hilfiger Hombre Acero Inoxidable Plateado 1710749 Tipo : Análogo Resistencia al Agua [m] : 50 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/7613272682695_1_dec6dbb6-78bb-491b-b41d-99088437a550.jpg?v=1786227030",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/7613272682695_2_e0cfda01-cb48-4a0d-9e32-02be63cc26e5.jpg?v=1786227030",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/7613272682695_3_fe6b920e-3851-4884-9130-20e601befa92.jpg?v=1786227030",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/7613272682695_4_79584093-74a0-4ec9-ba8d-37deb3759a52.jpg?v=1786227030"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-revisada-tommy-hilfiger-1710749.png?v=1796938918",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-tommy-hilfiger-1710749.png?v=1796938919",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/tommy-hilfiger-1710749-en-mu-eca.png?v=1796938921",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-tommy-hilfiger-1710749.png?v=1796938924"
       ],
       "variantes": [
         {
@@ -40439,7 +40438,7 @@
       "imagenes": [
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-del-219012.png?v=1796073670",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-del-tablero-del-219012.png?v=1796073671",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/219012-en-mu-eca-femenina.png?v=1796073673",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/correcci-n-de-orientaci-n-del-technomarine-219012.png?v=1796937166",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-de-bisel-y-corona-del-219012.png?v=1796073674"
       ],
       "variantes": [
@@ -40863,7 +40862,7 @@
           ],
           "precio": 399950.0,
           "precio_tachado": 799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -145427,7 +145426,6 @@
         "SEGURIDAD AL DOBLAR",
         "TMI",
         "TRITNITE",
-        "URBANEX",
         "VUELTAP"
       ],
       "descripcion": ":description Quartz 43 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 30023 pro diver para hombres, tamaño de la caja 43 mm de acero inoxidable, tamaño del pulso 185 mm de acero inoxidable, color oro, acero, pulso de 185 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Oro, acero Ancho pulso [mm] : 22 Largo pulso [mm] : 185 Color Bisel : Negro BezelMaterial : Metal Marca : Invicta BuckleType : Seguridad al doblar Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero, oro Ancho Caja [mm] : 43 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : Ninguno Color : Oro, acero País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Tritnite Material : Acero inoxidable MovementCaliber : PC32 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF12800 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -180817,8 +180815,7 @@
         "PARENT_3750007032050",
         "PLATEADO",
         "UNA PIE",
-        "URBANEX",
-        "VUELTAP"
+        "URBANEX"
       ],
       "descripcion": ":description Análogo 37 [mm] 30 [m] DESCRIPCIÓN Reloj curren kree4903 8482 para hombre, tamaño de la caja 37 mm de acero inoxidable, tamaño del pulso 220 mm de acero inoxidable, color plateado, pulso de 220 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Acero Inoxidable Color Pulso : Plateado Ancho pulso [mm] : 20 Largo pulso [mm] : 220 Color Bisel : Plateado Marca : Curren Calendario : No Material Caja : Acero Inoxidable Diseño Caja : Cuadrado Color Caja : Plateado Ancho Caja [mm] : 37 ClaspType : Desplegable Cristal : Mineral Color : Plateado País : China Tipo de Función : Cuarzo Género : Hombre Material : Acero Inoxidable MovementJewels : No SwissMade : No ShortDescription : CURREN 8482, una pieza de cuarzo diseñada para hombres que combina un estilo casual y de negocios. Tipo : Análogo Resistencia al Agua [m] : 30 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -193250,6 +193247,7 @@
         "TECHNOMARINE",
         "TMI",
         "TRITNITE",
+        "URBANEX",
         "VD53",
         "VUELTAP"
       ],
@@ -203682,9 +203680,9 @@
       ],
       "descripcion": "Reloj technomarine tm-121248 cruise para dama, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color blanco, pulso de 210 mm, resistencia al agua hasta 100 metros Quartz 42 [mm] 100 [m] DESCRIPCIÓN Reloj technomarine tm-121248 cruise para dama, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color blanco, pulso de 210 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Blanco Ancho pulso [mm] : 29 Largo pulso [mm] : 210 Color Bisel : Blanco BezelMaterial : Madre perla Marca : Technomarine Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Plata Ancho Caja [mm] : 42 ClaspType : Hebilla Cristal : Flame Fusion Color : Blanco País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : tritnita Material : Silicona MovementCaliber : PC21 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Cristal Tipo : Quartz Resistencia al Agua [m] : 100 serie : Monogram stones : Crystal family : TF1067 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678487424_72cf5e7e-f7d9-4826-b063-b19b8b605f59.jpg?v=1779223126",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_fbec8c33-2beb-4f22-ac27-d8e224a692c9.jpg?v=1779223126",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_d76449e3-1848-4947-a5d1-64c534ed243c.jpg?v=1779223126",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-technomarine-121248_3bf3ba4c-4ba0-43f0-8636-e5de2823a76b.png?v=1796935960",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-technomarine-121248.png?v=1796935964",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/technomarine-121248-en-playa-con-vestido-de-ba-o.png?v=1796935932",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_67120329-b672-4b0b-8ac7-1f6a063d9ef7.jpg?v=1779223126"
       ],
       "variantes": [
@@ -203883,7 +203881,7 @@
           ],
           "precio": 1599900.0,
           "precio_tachado": 1599900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -204184,7 +204182,7 @@
           ],
           "precio": 1199950.0,
           "precio_tachado": 2399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -214695,7 +214693,7 @@
           ],
           "precio": 1199950.0,
           "precio_tachado": 2399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -225516,6 +225514,7 @@
         "TECHNOMARINE",
         "TF1152",
         "TMI",
+        "URBANEX",
         "VD55",
         "VERDE"
       ],
@@ -227447,9 +227446,10 @@
       ],
       "descripcion": "Reloj technomarine tm-121249 cruise para dama, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color negro, pulso de 210 mm, resistencia al agua hasta 100 metros Quartz 42 [mm] 100 [m] DESCRIPCIÓN Reloj technomarine tm-121249 cruise para dama, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color negro, pulso de 210 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Negro Ancho pulso [mm] : 29 Largo pulso [mm] : 210 Color Bisel : Negro BezelMaterial : Madre perla Marca : Technomarine Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Plata Ancho Caja [mm] : 42 ClaspType : Hebilla Cristal : Flame Fusion Color : Negro País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : tritnita Material : Silicona MovementCaliber : PC21 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Cristal Tipo : Quartz Resistencia al Agua [m] : 100 serie : Monogram stones : Crystal family : TF1067 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678466955_86a35371-8487-4b16-bd63-e40227036bad.jpg?v=1779221722",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_6461a8a7-3e0b-4522-9a75-f98a2f78138f.jpg?v=1779221722",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_202_77018dff-305d-4091-aaf9-dc3d2a30ba43.jpg?v=1779221722",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-technomarine-121249.png?v=1796935282",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-technomarine-121249.png?v=1796935466",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/lifestyle-con-orientaci-n-del-reloj-invertida.png?v=1796937184",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-technomarine-121249.png?v=1796935470",
         "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaTechnomarine_203_6560a323-7e3f-4e58-9631-b821bf95f87f.jpg?v=1779221722"
       ],
       "variantes": [
@@ -228245,9 +228245,10 @@
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Quartz 42 [mm] 50 [m] DESCRIPCIÓN Reloj invicta número de serie 719027 sea para hombres, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 215 mm de silicona, color azul, pulso de 215 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Silicona Color Pulso : Azul Ancho pulso [mm] : 22 Largo pulso [mm] : 215 Color Bisel : Azul BezelMaterial : Metal Marca : INVICTA Calendario : Fecha, día Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Oro rosa Ancho Caja [mm] : 42 ClaspType : Regular Cristal : Mineral Color : Azul País : Japón Tipo de Función : Quartz Género : Hombre LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona MovementCaliber : VH68 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 50 serie : Dream family : TF0807 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678943319.jpg?v=1779221671",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/886678943319_201.jpg?v=1779221671",
-        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/cajaCartonInvicta_bcf9b6d5-a19f-4227-aa9b-f79f0bbe94df.jpg?v=1779221671"
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/principal-technomarine-719027.png?v=1796935208",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/macro-technomarine-719027.png?v=1796935213",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/technomarine-719027-en-mu-eca.png?v=1796935211",
+        "https://cdn.shopify.com/s/files/1/0541/9879/6483/files/detalle-technomarine-719027.png?v=1796935214"
       ],
       "variantes": [
         {
@@ -232731,7 +232732,7 @@
         "TRITNITE",
         "URBANEX",
         "VD53",
-        "VUELTAPMED",
+        "VUELTAP",
         "WHITE"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Quartz 39 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 36909 blu para lady, tamaño de la caja 39 mm de stainless steel, tamaño del pulso 200 mm de silicone, stainless steel, color black, gold, pulso de 200 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicone, Stainless Steel Color Pulso : Black, Gold Ancho pulso [mm] : 22 Largo pulso [mm] : 200 Color Bisel : Gold BezelMaterial : Metal Marca : INVICTA BuckleType : Buckle Calendario : Date Material Caja : Stainless Steel Diseño Caja : Circular Color Caja : Gold Ancho Caja [mm] : 39 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : 60 Second Color : Black, Gold País : Japan Género : Mujer Interchangeable : No LuminousColor : White LuminousMaterial : Tritnite Material : Silicone, Stainless Steel MovementCaliber : VD53 MovementComponents : Japan MovementJewels : No SwissMade : No StoneType : None ShortDescription : INVICTA BLU Lady 39mm Stainless Steel Gold Gold dial VD53 Quartz Tipo : Quartz Resistencia al Agua [m] : 100 family : PF8119 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -329721,7 +329722,7 @@
           ],
           "precio": 559950.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -374163,7 +374164,7 @@
           ],
           "precio": 514950.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -453849,6 +453850,7 @@
         "SPEEDWAY",
         "TMI",
         "TRITNITE",
+        "URBANEX",
         "VD54"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Quartz 48 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 24212 speedway para hombre, tamaño de la caja 48 mm de acero inoxidable, tamaño del pulso 185 mm de acero inoxidable, color acero, pulso de 185 mm, resistencia al agua hasta 100 metros DETALLES Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material Pulso : Acero Inoxidable Color Pulso : Acero Ancho pulso [mm] : 24 Largo pulso [mm] : 185 Color Bisel : Azul Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería BezelMaterial : Metal Marca : INVICTA BuckleType : Regular Calendario : Ninguna Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero inoxidable Ancho Caja [mm] : 48 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : 60 segundos Color : Acero País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería LuminousMaterial : Tritnite Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material : Acero Inoxidable MovementCaliber : VD54 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguna Tipo : Quartz Resistencia al Agua [m] : 100 family : PF9458 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
