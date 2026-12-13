@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T10:42:04.838915+00:00",
+  "generado": "2026-12-13T12:16:38.261474+00:00",
   "total": 10000,
   "productos": [
     {
@@ -311155,7 +311155,6 @@
         "SI",
         "TIMEX",
         "UNISEXO",
-        "URBANEX",
         " TIMEXACTIVITYANDST"
       ],
       "descripcion": "Reloj timex tw5m55600 activity and step tracker para unisex, tamaño de la caja 40 mm de resina, tamaño del pulso 220 mm de resina, color negro, pulso de 220 mm, resistencia al agua hasta 30 metros Digital 40 [mm] 30 [m] DESCRIPCIÓN Reloj timex tw5m55600 activity and step tracker para unisex, tamaño de la caja 40 mm de resina, tamaño del pulso 220 mm de resina, color negro, pulso de 220 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Resina Color Pulso : Negro Ancho pulso [mm] : 20 Largo pulso [mm] : 220 Color Bisel : Gris Marca : Timex Calendario : Sí Material Caja : Resina Diseño Caja : Rectangular Color Caja : Negro Ancho Caja [mm] : 40 ClaspType : Hebilla Cristal : Mineral Color : Negro País : Estados Unidos Tipo de Función : Cuarzo Género : Unisexo Material : Resina MovementJewels : No SwissMade : No ShortDescription : Timex Activity and Step Tracker, un reloj fácil de usar que incluye la funcionalidad que necesita para lograr su mejor marca personal. Tipo : Digital Resistencia al Agua [m] : 30 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -311176,7 +311175,7 @@
           ],
           "precio": 112900.0,
           "precio_tachado": 449900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -440841,7 +440840,6 @@
         "ROJO",
         "SILICONA",
         "TMI",
-        "URBANEX",
         "VD54",
         "ZAGER EXCLUSIVE",
         "ZAGEREXCLUSIVE"
@@ -440862,7 +440860,7 @@
           ],
           "precio": 1039950.0,
           "precio_tachado": 2079900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
