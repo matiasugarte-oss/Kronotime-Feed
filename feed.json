@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T02:02:32.714089+00:00",
+  "generado": "2026-12-14T03:54:34.716237+00:00",
   "total": 10000,
   "productos": [
     {
@@ -19203,7 +19203,8 @@
         "EnviogratisTag",
         "INVICTA",
         "MED",
-        "S1 RALLY"
+        "S1 RALLY",
+        "VUELTAPMED"
       ],
       "descripcion": ":description Quartz 44 [mm] 30 [m] DESCRIPCIÓN Reloj invicta 79006 s1 rally para hombres, tamaño de la caja 44 mm de metal, tamaño del pulso 230 mm de acero inoxidable, color negro, pulso de 230 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Negro Ancho pulso [mm] : 21 Largo pulso [mm] : 230 Color Bisel : Plata, Negro BezelMaterial : Metal Marca : Invicta BuckleType : Botón pulsador Calendario : Día Material Caja : Metal Diseño Caja : Circular Color Caja : Negro Ancho Caja [mm] : 44 ClaspType : Botón pulsador Cristal : Glass ChronographFunction : Ninguno Color : Negro País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Ninguno LuminousMaterial : Ninguno Material : Acero inoxidable MovementCaliber : AX32 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 30 family : PF24003 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -20609,7 +20610,8 @@
         "APUESTAINVICTA",
         "INVICTA",
         "MED",
-        "SPECIALTY"
+        "SPECIALTY",
+        "VUELTAP"
       ],
       "descripcion": ":description Quartz 40 [mm] 30 [m] DESCRIPCIÓN Reloj invicta 69725 specialty para men, tamaño de la caja 40 mm de steel, tamaño del pulso 190 mm de stainless steel, color silver, gold, pulso de 190 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Stainless Steel Color Pulso : Silver, Gold Ancho pulso [mm] : 20 Largo pulso [mm] : 190 Color Bisel : Gold BezelMaterial : Metal Marca : INVICTA BuckleType : Butterfly Calendario : None Material Caja : Steel Diseño Caja : Circular Color Caja : Steel Ancho Caja [mm] : 40 ClaspType : Butterfly Cristal : Flame Fusion ChronographFunction : None Color : Silver, Gold País : Singapore Tipo de Función : Quartz Género : Hombre LuminousColor : White LuminousMaterial : Alkaline earth aluminate Material : Stainless Steel MovementCaliber : PC21S MovementComponents : Singapore MovementJewels : No SwissMade : No StoneType : None ShortDescription : Invicta Specialty Men 40mm Steel Tone Case Gold Metal Dial GoldSilver Band PC21S Quartz Tipo : Quartz Resistencia al Agua [m] : 30 family : PF24772 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -31589,8 +31591,7 @@
         "Si",
         "SILICONA",
         "URBANEX",
-        "VERDE",
-        "VUELTAP"
+        "VERDE"
       ],
       "descripcion": ":description Análogo 32 [mm] 30 [m] DESCRIPCIÓN Reloj curren kree5105 elegance para hombre, tamaño de la caja 32 mm de acero inoxidable, tamaño del pulso 200 mm de silicona, color verde, pulso de 200 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Silicona Color Pulso : Verde Ancho pulso [mm] : 11 Largo pulso [mm] : 200 Color Bisel : Verde Marca : Curren Calendario : Sí Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Dorado Ancho Caja [mm] : 32 ClaspType : Hebilla Cristal : Mineral Color : Verde País : China Tipo de Función : Cuarzo Género : Hombre Material : Silicona MovementJewels : No SwissMade : No ShortDescription : Reloj Curren Hombre verde KREE5105 Tipo : Análogo Resistencia al Agua [m] : 30 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -199456,7 +199457,7 @@
           ],
           "precio": 1239900.0,
           "precio_tachado": 1239900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -322527,7 +322528,7 @@
           ],
           "precio": 999900.0,
           "precio_tachado": 2539900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -322807,7 +322808,7 @@
           ],
           "precio": 599900.0,
           "precio_tachado": 1339900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
