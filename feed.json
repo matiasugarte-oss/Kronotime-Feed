@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T20:37:18.312825+00:00",
+  "generado": "2026-12-14T22:26:25.837582+00:00",
   "total": 10000,
   "productos": [
     {
@@ -8577,7 +8577,7 @@
           ],
           "precio": 199950.0,
           "precio_tachado": 399900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -15971,7 +15971,7 @@
           ],
           "precio": 879920.0,
           "precio_tachado": 1099900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -16116,7 +16116,7 @@
           ],
           "precio": 839920.0,
           "precio_tachado": 1049900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -18708,8 +18708,7 @@
       "tipo": "RELOJES",
       "tags": [
         "INVICTA",
-        "PRO DIVER",
-        "URBANEX"
+        "PRO DIVER"
       ],
       "descripcion": ":description Quartz 42 [mm] 200 [m] DESCRIPCIÓN Reloj invicta 51150 pro diver para men, tamaño de la caja 42 mm de stainless steel, tamaño del pulso 215 mm de nylon, color brown, pulso de 215 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Nylon Color Pulso : Brown Ancho pulso [mm] : 22 Largo pulso [mm] : 215 Color Bisel : Blue BezelMaterial : Metal Marca : INVICTA BuckleType : Buckle Calendario : Date Material Caja : Stainless Steel Diseño Caja : Circular Color Caja : Brown Ancho Caja [mm] : 42 Cristal : Mineral ChronographFunction : None Color : Brown País : Japan Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : White LuminousMaterial : Tritnite Material : Nylon MovementCaliber : PC32 MovementComponents : Japan MovementJewels : No SwissMade : No StoneType : None ShortDescription : Invicta Pro Diver Latam Exclusive Men 42mm Brown Tone Case Blue Metal Dial Brown Band Quartz Tipo : Quartz Resistencia al Agua [m] : 200 serie : LATAM Exclusive family : PF23980 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -19761,7 +19760,6 @@
         "APUESTAINVICTA",
         "INVICTA",
         "PRO DIVER",
-        "URBANEX",
         "VUELTAP"
       ],
       "descripcion": ":description Quartz 42 [mm] 200 [m] DESCRIPCIÓN Reloj invicta 51146 pro diver para men, tamaño de la caja 42 mm de stainless steel, tamaño del pulso 215 mm de nylon, color green, pulso de 215 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Nylon Color Pulso : Green Ancho pulso [mm] : 22 Largo pulso [mm] : 215 Color Bisel : Green BezelMaterial : Metal Marca : INVICTA BuckleType : Buckle Calendario : Date Material Caja : Stainless Steel Diseño Caja : Circular Color Caja : Gold Ancho Caja [mm] : 42 Cristal : Mineral ChronographFunction : None Color : Green País : Japan Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : White LuminousMaterial : Tritnite Material : Nylon MovementCaliber : PC32 MovementComponents : Japan MovementJewels : No SwissMade : No StoneType : None ShortDescription : Men 42mm Gold Tone Case Green Metal Dial Green Band PC32 Quartz Tipo : Quartz Resistencia al Agua [m] : 200 serie : LATAM Exclusive family : PF23980 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -39885,7 +39883,9 @@
         "PARENT_7613272688833",
         "RELOJ TOMMY HILFIGER",
         "SILICONA",
-        "TOMMY HILFIGER"
+        "TOMMY HILFIGER",
+        "URBANEX",
+        "VUELTAP"
       ],
       "descripcion": ":description Análogo 42 [mm] 100 [m] DESCRIPCIÓN Reloj tommy hilfiger 1792264 tommy hilfiger para hombre, tamaño de la caja 42 mm de silicona, tamaño del pulso 205 mm de silicona, color blanco, pulso de 205 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Blanco Ancho pulso [mm] : 21 Largo pulso [mm] : 205 Color Bisel : Negro Marca : Tommy Hilfiger Calendario : No Material Caja : Silicona Diseño Caja : Circular Color Caja : Negro Ancho Caja [mm] : 42 ClaspType : Hebilla Cristal : Mineral Color : Blanco País : China Tipo de Función : Cuarzo Género : Hombre Material : Silicona MovementJewels : No SwissMade : No ShortDescription : Reloj Tommy Hilfiger Hombre blanco Silicona 1792264 Tipo : Análogo Resistencia al Agua [m] : 100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -49194,8 +49194,7 @@
         "RECTANGULAR",
         "RESINA",
         "UNISEXO",
-        "URBANEX",
-        "VUELTAP"
+        "URBANEX"
       ],
       "descripcion": ":description Digital 33.5 [mm] 30 [m] DESCRIPCIÓN Reloj casio la-680wga-1b para unisex, tamaño de la caja 33.5 mm de acero inoxidable, tamaño del pulso 15 mm de acero inoxidable, color dorado, pulso de 15 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Acero Inoxidable Color Pulso : Dorado Ancho pulso [mm] : 210 Largo pulso [mm] : 15 Color Bisel : Multicolor Marca : CASIO Calendario : Calendario Material Caja : Acero Inoxidable Diseño Caja : Rectangular Color Caja : Dorado Ancho Caja [mm] : 33.5 ClaspType : Desplegable Cristal : Resina Color : Dorado País : Japan Tipo de Función : Cuarzo Género : Unisexo Material : Acero Inoxidable MovementJewels : No SwissMade : No Tipo : Digital Resistencia al Agua [m] : 30 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -311857,8 +311856,7 @@
         "SI",
         "TIMEX",
         "TIMEXRELOJDIGITALPAR",
-        "UFC DEBUT",
-        "URBANEX"
+        "UFC DEBUT"
       ],
       "descripcion": "Reloj timex tw4b27200 ufc debut para hombre, tamaño de la caja 50 mm de resina, tamaño del pulso 200 mm de resina, color negro, pulso de 200 mm, resistencia al agua hasta 200 metros Digital 50 [mm] 200 [m] DESCRIPCIÓN Reloj timex tw4b27200 ufc debut para hombre, tamaño de la caja 50 mm de resina, tamaño del pulso 200 mm de resina, color negro, pulso de 200 mm, resistencia al agua hasta 200 metros DETALLES Material Pulso : Resina Color Pulso : Negro Ancho pulso [mm] : 18 Largo pulso [mm] : 200 Color Bisel : Negro Marca : Timex Calendario : Sí Material Caja : Resina Diseño Caja : Circular Color Caja : Gris Ancho Caja [mm] : 50 ClaspType : Hebilla Cristal : Mineral Color : Negro País : Estados Unidos Tipo de Función : Cuarzo Género : Hombre Material : Resina MovementJewels : No SwissMade : No ShortDescription : Timex Reloj Digital para Hombre de Cuarzo con Correa en Plástico TW4B27200 Tipo : Digital Resistencia al Agua [m] : 200 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -311878,7 +311876,7 @@
           ],
           "precio": 224900.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -314298,7 +314296,8 @@
         "NO",
         "PARENT_4549526328480",
         "RELOJ CASIO EDIFICE",
-        "Si"
+        "Si",
+        "URBANEX"
       ],
       "descripcion": ":description Análogo-digital 47 [mm] 100 [m] DESCRIPCIÓN Reloj casio efv-c110l-1avdf chronograph para hombre, tamaño de la caja 47 mm de acero inoxidable, tamaño del pulso 200 mm de cuero, color negro, pulso de 200 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Cuero Color Pulso : Negro Ancho pulso [mm] : 22 Largo pulso [mm] : 200 Color Bisel : Negro Marca : Casio Calendario : Sí Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Negro Ancho Caja [mm] : 47 ClaspType : Hebilla Cristal : Mineral Color : Negro País : China Tipo de Función : Cuarzo Género : Hombre Material : Cuero MovementJewels : No SwissMade : No ShortDescription : Reloj Casio Edifice Chronograph EFV-C110L-1AVDF, caja 47mm Negro acero inoxidable, esfera Negro, correa cuero Negro, 100m WR solar con calendario Tipo : Análogo-Digital Resistencia al Agua [m] : 100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -314318,7 +314317,7 @@
           ],
           "precio": 549900.0,
           "precio_tachado": 1049900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -332645,7 +332644,6 @@
         "QUARTZ",
         "SINGAPUR",
         "TMI",
-        "URBANEX",
         "VUELTAP",
         "WILDFLOWER"
       ],
@@ -339045,7 +339043,8 @@
         "QUARTZ",
         "RELOJES",
         "RELOJESINV",
-        "SILICONA"
+        "SILICONA",
+        "URBANEX"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Quartz 45 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 40007 pro diver para hombres, tamaño de la caja 45 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color negro, pulso de 210 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso Silicona Color Pulso Negro Ancho pulso [mm] 22 Largo pulso [mm] 210 Color Bisel Negro Marca Invicta Calendario Ninguna Material Caja Acero inoxidable Diseño Caja Circular Color Caja Plata Ancho Caja [mm] 45 Cristal Flame Fusion País Japón Tipo de Función Quartz Género Hombre Tipo Quartz Resistencia al Agua [m] 100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -339064,9 +339063,9 @@
           "opciones_nombres": [
             "Title"
           ],
-          "precio": 299900.0,
+          "precio": 439950.0,
           "precio_tachado": 879900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -342872,7 +342871,7 @@
           ],
           "precio": 619950.0,
           "precio_tachado": 1239900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -454160,7 +454159,7 @@
           ],
           "precio": 599950.0,
           "precio_tachado": 1199900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -481368,7 +481367,6 @@
         "SCUBA",
         "TMI",
         "TRITNITE",
-        "URBANEX",
         "VD53"
       ],
       "descripcion": "Desde su creación hace más de un siglo, Invicta siempre ha brindado innovación a lo largo de su historia. Cada reloj cuenta con una vision y un propósito establecido; diseñado para afrontar las actividades más aventureras. La marca Invicta nos ofrece un estándar de calidad y rendimiento notable. Cuarzo 50 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 22313 pro diver para hombre, tamaño de la caja 50 mm de acero inoxidable, tamaño del pulso 212 mm de acero inoxidable, color negro, pulso de 212 mm, resistencia al agua hasta 100 metros DETALLES Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material Pulso : Acero Inoxidable Color Pulso : Negro Ancho pulso [mm] : 26 Largo pulso [mm] : 212 Color Bisel : Azul Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería BezelMaterial : Metal Marca : Invicta BuckleType : Regular Calendario : Fecha Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Dorado Ancho Caja [mm] : 50 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : 60 segundos Color : Negro País : Japón Tipo de Función : Cuarzo Género : Hombre Interchangeable : No LuminousColor : Blanco Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería LuminousMaterial : Tritnite Garantía : 3 años maquinaria y 3 años batería Garantía : 3 años maquinaria y 1 años batería Material : Acero Inoxidable MovementCaliber : VD53 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguna Tipo : Cuarzo Resistencia al Agua [m] : 100 serie : SCUBA family : PF7887 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -537906,7 +537904,6 @@
         "SPECIALTY",
         "TMI",
         "TRITNITE",
-        "URBANEX",
         "VD51",
         "VUELTAP",
         "VUELTAPMED"
@@ -540408,6 +540405,7 @@
         "RELOJES",
         "TMI",
         "TRITNITA",
+        "URBANEX",
         "VD53",
         "VERDE",
         "VUELTAP",
