@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T02:58:06.032243+00:00",
+  "generado": "2026-12-15T04:55:08.765909+00:00",
   "total": 10000,
   "productos": [
     {
@@ -227375,7 +227375,6 @@
         "TF0799",
         "TMI",
         "TRITNITA",
-        "URBANEX",
         "VD53",
         "VUELTAP",
         "VUELTAPMED"
@@ -227740,8 +227739,7 @@
         "TECHNOMARINE",
         "TF1067",
         "TMI",
-        "TRITNITA",
-        "URBANEX"
+        "TRITNITA"
       ],
       "descripcion": "Reloj technomarine tm-121249 cruise para dama, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color negro, pulso de 210 mm, resistencia al agua hasta 100 metros Quartz 42 [mm] 100 [m] DESCRIPCIÓN Reloj technomarine tm-121249 cruise para dama, tamaño de la caja 42 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color negro, pulso de 210 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Negro Ancho pulso [mm] : 29 Largo pulso [mm] : 210 Color Bisel : Negro BezelMaterial : Madre perla Marca : Technomarine Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Plata Ancho Caja [mm] : 42 ClaspType : Hebilla Cristal : Flame Fusion Color : Negro País : Japón Tipo de Función : Quartz Género : Mujer LuminousColor : Blanco LuminousMaterial : tritnita Material : Silicona MovementCaliber : PC21 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Cristal Tipo : Quartz Resistencia al Agua [m] : 100 serie : Monogram stones : Crystal family : TF1067 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -329162,8 +329160,7 @@
         "SEGURIDAD",
         "TMI",
         "VH61",
-        "VUELTAP",
-        "VUELTAPMED"
+        "VUELTAP"
       ],
       "descripcion": ":description Quartz 44 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 50150 sea vulture para hombres, tamaño de la caja 44 mm de acero inoxidable, tamaño del pulso 190 mm de acero inoxidable, color acero, pulso de 190 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Acero inoxidable Color Pulso : Acero Ancho pulso [mm] : 28 Largo pulso [mm] : 190 Color Bisel : Plata BezelMaterial : Latón Marca : Invicta BuckleType : Plegado de seguridad Calendario : Fecha Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Acero Ancho Caja [mm] : 44 ClaspType : Seguridad Cristal : Mineral ChronographFunction : 24 horas Color : Acero País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Nueva Lite Material : Acero inoxidable MovementCaliber : VH61 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF22947 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -490679,7 +490676,7 @@
           ],
           "precio": 279975.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
