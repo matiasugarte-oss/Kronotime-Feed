@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T20:54:16.561339+00:00",
+  "generado": "2026-12-16T21:52:28.524150+00:00",
   "total": 10000,
   "productos": [
     {
@@ -9246,7 +9246,7 @@
           ],
           "precio": 199950.0,
           "precio_tachado": 399900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -12385,7 +12385,7 @@
           ],
           "precio": 249900.0,
           "precio_tachado": 249900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -21047,7 +21047,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 1119900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -34292,8 +34292,7 @@
         "SILICONA",
         "TMI",
         "URBANEX",
-        "VUELTAP",
-        "VUELTAPMED"
+        "VUELTAP"
       ],
       "descripcion": ":description Quartz 50 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 50645 aviator para hombres, tamaño de la caja 50 mm de acero inoxidable, tamaño del pulso 220 mm de silicona, color blanco, pulso de 220 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Blanco Ancho pulso [mm] : 26 Largo pulso [mm] : 220 Color Bisel : Azul Tiffany BezelMaterial : Metal Marca : Invicta BuckleType : Hebilla Calendario : Ninguno Material Caja : Acero inoxidable Diseño Caja : Circular Color Caja : Gunmetal Ancho Caja [mm] : 50 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : Ninguno Color : Blanco País : Japón Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Nuevo Lite Material : Silicona MovementCaliber : PC21AF MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguno Tipo : Quartz Resistencia al Agua [m] : 100 family : PF23631 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -39924,7 +39923,7 @@
           ],
           "precio": 479920.0,
           "precio_tachado": 599900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -82102,7 +82101,7 @@
           ],
           "precio": 789950.0,
           "precio_tachado": 1579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -135875,8 +135874,7 @@
         "SILICONA",
         "TMI",
         "TRITNITA",
-        "VH63",
-        "VUELTAP"
+        "VH63"
       ],
       "descripcion": ":description Cuarzo 50 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 33944 pro diver para hombre, tamaño de la caja 50 mm de acero inoxidable, tamaño del pulso 210 mm de silicona, color negro, pulso de 210 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Negro Ancho pulso [mm] : 26 Largo pulso [mm] : 210 Color Bisel : Negro BezelMaterial : Metal Marca : INVICTA BuckleType : Hebilla Calendario : Dia de cita Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Oro rosa Ancho Caja [mm] : 50 Cristal : Flame Fusion ChronographFunction : 24 horas Color : Negro País : Japón Tipo de Función : Cuarzo Género : Hombre Interchangeable : No LuminousColor : Blanco LuminousMaterial : Tritnita Material : Silicona MovementCaliber : VH63 MovementComponents : Japón MovementJewels : No SwissMade : No StoneType : Ninguna Tipo : Cuarzo Resistencia al Agua [m] : 100 serie : LATAM Exclusive family : PF10577 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -149967,7 +149965,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 879900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -175923,7 +175921,7 @@
           ],
           "precio": 329900.0,
           "precio_tachado": 579900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -188646,7 +188644,7 @@
           ],
           "precio": 919950.0,
           "precio_tachado": 1839900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -214338,7 +214336,7 @@
           ],
           "precio": 449970.0,
           "precio_tachado": 1499900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -267111,7 +267109,8 @@
         "RELOJTOMMYHILFIGERCO",
         "SILICONA",
         "TOMMY HILFIGER",
-        "TOMMYHILFIGER"
+        "TOMMYHILFIGER",
+        "VUELTAP"
       ],
       "descripcion": "Reloj tommy hilfiger 1792231 cronografo para hombre, tamaño de la caja 44 mm de acero inoxidable, tamaño del pulso 220 mm de silicona, color blanco, pulso de 220 mm, resistencia al agua hasta 100 metros Análogo 44 [mm] 100 [m] DESCRIPCIÓN Reloj tommy hilfiger 1792231 cronografo para hombre, tamaño de la caja 44 mm de acero inoxidable, tamaño del pulso 220 mm de silicona, color blanco, pulso de 220 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicona Color Pulso : Blanco Ancho pulso [mm] : 21 Largo pulso [mm] : 220 Color Bisel : Azul Marca : Tommy Hilfiger Calendario : Cronógrafo Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Blanco Ancho Caja [mm] : 44 ClaspType : Hebilla Cristal : Mineral Color : Blanco País : China Tipo de Función : Cuarzo Género : Hombre Material : Silicona MovementJewels : No SwissMade : No ShortDescription : Reloj Tommy Hilfiger con cronógrafo de silicona blanca y esfera azul para hombre Tipo : Análogo Resistencia al Agua [m] : 100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -328185,7 +328184,7 @@
           ],
           "precio": 734930.0,
           "precio_tachado": 1049900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -346145,7 +346144,7 @@
           ],
           "precio": 899950.0,
           "precio_tachado": 1799900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -363453,7 +363452,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -385416,8 +385415,7 @@
         "PARENT_4549526375422",
         "RELOJ CASIO PARA HOM",
         "RESINA",
-        "URBANEX",
-        "VUELTAP"
+        "URBANEX"
       ],
       "descripcion": ":description Análogo 50 [mm] 10 [m] DESCRIPCIÓN Reloj casio mw-620h-1avdf mw620h para hombre, tamaño de la caja 50 mm de resina, tamaño del pulso 215 mm de resina, color negro, pulso de 215 mm, resistencia al agua hasta 10 metros DETALLES Material Pulso : Resina Color Pulso : Negro Ancho pulso [mm] : 14 Largo pulso [mm] : 215 Color Bisel : Negro Marca : Casio Calendario : Cronógrafo Material Caja : Resina Diseño Caja : Circular Color Caja : Negro Ancho Caja [mm] : 50 ClaspType : Hebilla Cristal : Mineral Color : Negro País : China Tipo de Función : Cuarzo Género : Hombre Material : Resina MovementJewels : No SwissMade : No ShortDescription : Reloj Casio para hombre Tipo : Análogo Resistencia al Agua [m] : 10 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
