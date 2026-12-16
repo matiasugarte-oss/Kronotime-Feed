@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T14:08:45.905457+00:00",
+  "generado": "2026-12-16T15:00:46.787921+00:00",
   "total": 10000,
   "productos": [
     {
@@ -21019,7 +21019,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 1119900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -39781,7 +39781,7 @@
           ],
           "precio": 479920.0,
           "precio_tachado": 599900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -150770,7 +150770,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -312455,7 +312455,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -346684,7 +346684,7 @@
           ],
           "precio": 699900.0,
           "precio_tachado": 699900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
