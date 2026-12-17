@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T21:51:08.860275+00:00",
+  "generado": "2026-12-17T22:46:42.700879+00:00",
   "total": 10000,
   "productos": [
     {
@@ -18384,7 +18384,6 @@
         "APUESTAINVICTA",
         "INVICTA",
         "PRO DIVER",
-        "URBANEX",
         "VUELTAP",
         "VUELTAPMED"
       ],
@@ -38433,7 +38432,6 @@
         "S1 RALLY",
         "SILICONE",
         "SINGAPORE",
-        "URBANEX",
         "VUELTAP",
         "VUELTAPMED",
         "WHITE"
@@ -150799,7 +150797,7 @@
           ],
           "precio": 689950.0,
           "precio_tachado": 1379900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -312473,7 +312471,7 @@
           ],
           "precio": 459950.0,
           "precio_tachado": 919900.0,
-          "disponible": false,
+          "disponible": true,
           "imagen": null
         }
       ]
@@ -507944,7 +507942,6 @@
         "RELOJES",
         "TMI",
         "TRITNITA",
-        "URBANEX",
         "VD53",
         "VUELTAP"
       ],
