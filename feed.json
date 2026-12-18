@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T09:58:18.033661+00:00",
+  "generado": "2026-12-18T10:55:36.279699+00:00",
   "total": 10000,
   "productos": [
     {
@@ -145229,7 +145229,7 @@
           ],
           "precio": 299900.0,
           "precio_tachado": 899900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -182448,8 +182448,7 @@
         "OfertaTAG",
         "PARENT_4971850058854",
         "RELOJ REDONDO CON ES",
-        "RESINA",
-        "URBANEX"
+        "RESINA"
       ],
       "descripcion": ":description Análogo 39 [mm] 30 [m] DESCRIPCIÓN Reloj casio mq-71-1b mq-71-1b para hombre, tamaño de la caja 39 mm de resina, tamaño del pulso 220 mm de resina, color negro, pulso de 220 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : resina Color Pulso : negro Ancho pulso [mm] : 20 Largo pulso [mm] : 220 Color Bisel : negro Marca : casio Calendario : no Material Caja : resina Diseño Caja : circular Color Caja : negro Ancho Caja [mm] : 39 ClaspType : hebilla Cristal : mineral Color : negro País : japón Tipo de Función : cuarzo Género : Hombre Material : resina MovementJewels : No SwissMade : No ShortDescription : reloj redondo con esfera negra con manecillas luminosas e índices arábigos. caja de resina y tapa trasera metalica acero inoxidable de 1.339 in con ventana de esfera mineral. movimiento de cuarzo con pantalla analógica. banda de resina acanalada con cierre de hebilla. Tipo : análogo Resistencia al Agua [m] : 30 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -346699,8 +346698,7 @@
         "PARENT_8430622824715",
         "PLATEADO",
         "RELOJ CRONóGRAFO FE",
-        "TIMELESS CHRONOGRAPH",
-        "URBANEX"
+        "TIMELESS CHRONOGRAPH"
       ],
       "descripcion": ":description Análogo 45 [mm] 100 [m] DESCRIPCIÓN Reloj festina f20704/2 timeless chronograph para hombre, tamaño de la caja 45 mm de acero inoxidable, tamaño del pulso 220 mm de acero inoxidable, color plateado, pulso de 220 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Acero Inoxidable Color Pulso : Plateado Ancho pulso [mm] : 22 Largo pulso [mm] : 220 Color Bisel : Azul Marca : Festina Calendario : Cronógrafo Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Plateado Ancho Caja [mm] : 45 ClaspType : Desplegable Cristal : Mineral Color : Plateado País : China Tipo de Función : Cuarzo Género : Hombre Material : Acero Inoxidable MovementJewels : No SwissMade : No ShortDescription : Reloj cronógrafo Festina Timeless Tipo : Análogo Resistencia al Agua [m] : 100 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -368591,7 +368589,7 @@
           ],
           "precio": 74900.0,
           "precio_tachado": 74900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
