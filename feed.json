@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T02:37:05.058538+00:00",
+  "generado": "2026-12-25T10:38:54.091017+00:00",
   "total": 10000,
   "productos": [
     {
@@ -10691,7 +10691,7 @@
       "tags": [
         "ELEMENTS",
         "INVICTA",
-        "VUELTAPMED"
+        "VUELTAP"
       ],
       "descripcion": ":description Análogo 48 [mm] 200 [m] DESCRIPCIÓN Los relojes Invicta desafían el mundo de la moda y el estimo con creaciones únicas e innovadoras en sus diseños, funcionalidades y capacidad de adaptarse a todas las situaciones de la vida diaria. ¿Qué esperas para comprar el tuyo? DETALLES Material Pulso : Acero Inoxidable Color Pulso : Plateado Marca : Invicta Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -12024,7 +12024,6 @@
         "STAINLESS STEEL",
         "STEEL",
         "TMI",
-        "URBANEX",
         "VD74",
         "WHITE"
       ],
@@ -12046,7 +12045,7 @@
           ],
           "precio": 749950.0,
           "precio_tachado": 1499900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -25228,7 +25227,6 @@
         "STAINLESS STEEL",
         "TMI",
         "VUELTAP",
-        "VUELTAPMED",
         "WHITE"
       ],
       "descripcion": ":description Quartz 50 [mm] 100 [m] DESCRIPCIÓN Reloj invicta 50668 aviator para men, tamaño de la caja 50 mm de stainless steel, tamaño del pulso 220 mm de silicone, color black, pulso de 220 mm, resistencia al agua hasta 100 metros DETALLES Material Pulso : Silicone Color Pulso : Black Ancho pulso [mm] : 26 Largo pulso [mm] : 220 Color Bisel : Black BezelMaterial : Metal Marca : INVICTA BuckleType : Buckle Calendario : None Material Caja : Stainless Steel Diseño Caja : Circular Color Caja : Rose Gold Ancho Caja [mm] : 50 ClaspType : Regular Cristal : Flame Fusion ChronographFunction : None Color : Black País : Japan Tipo de Función : Quartz Género : Hombre Interchangeable : No LuminousColor : White LuminousMaterial : New Lite Material : Silicone MovementCaliber : PC21AF MovementComponents : Japan MovementJewels : No SwissMade : No StoneType : None ShortDescription : Invicta Aviator Men 50mm Rose Gold Tone Case Black Metal Dial Black Band PC21AF Quartz Tipo : Quartz Resistencia al Agua [m] : 100 family : PF23631 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
@@ -35323,7 +35321,7 @@
             "Title"
           ],
           "precio": 899950.0,
-          "precio_tachado": 1799900.0,
+          "precio_tachado": 999900.0,
           "disponible": false,
           "imagen": null
         }
@@ -39124,8 +39122,8 @@
           "opciones_nombres": [
             "Title"
           ],
-          "precio": 1029900.0,
-          "precio_tachado": 1029900.0,
+          "precio": 439950.0,
+          "precio_tachado": 879900.0,
           "disponible": false,
           "imagen": null
         }
@@ -184287,8 +184285,7 @@
         "PARENT_4549526415111",
         "RELOJ CASIO F-91WS-7",
         "RESINA",
-        "Si",
-        "URBANEX"
+        "Si"
       ],
       "descripcion": ":description Digital 38 [mm] 30 [m] DESCRIPCIÓN Reloj casio f-91ws-7a2df f-91 para mujer, tamaño de la caja 38 mm de acero inoxidable, tamaño del pulso 175 mm de resina, color blanco, pulso de 175 mm, resistencia al agua hasta 30 metros DETALLES Material Pulso : Resina Color Pulso : Blanco Ancho pulso [mm] : 18 Largo pulso [mm] : 175 Color Bisel : Blanco Marca : Casio Calendario : Sí Material Caja : Acero Inoxidable Diseño Caja : Cuadrado Color Caja : Gris Ancho Caja [mm] : 38 ClaspType : Hebilla Cristal : Mineral Color : Blanco País : China Tipo de Función : Cuarzo Género : Mujer Material : Resina MovementJewels : No SwissMade : No ShortDescription : Reloj Casio F-91WS-7A2DF, caja 38mm Transparente resina, esfera Azul, correa resina Azul, 30m WR Tipo : Digital Resistencia al Agua [m] : 30 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
@@ -184305,7 +184302,7 @@
           ],
           "precio": 129900.0,
           "precio_tachado": 219900.0,
-          "disponible": true,
+          "disponible": false,
           "imagen": null
         }
       ]
@@ -314745,7 +314742,7 @@
           "opciones_nombres": [
             "Title"
           ],
-          "precio": 299900.0,
+          "precio": 369950.0,
           "precio_tachado": 739900.0,
           "disponible": false,
           "imagen": null
@@ -398842,8 +398839,7 @@
         "SI",
         "TIMELESS",
         "URBANEX",
-        "VERDE",
-        "VUELTAP"
+        "VERDE"
       ],
       "descripcion": "Casio es la marca pionera en desarrollar y comercializar relojes digitales de pulsera. Es la marca con mayor prestigio en todo el mundo entre la relojería de gran consumo, la durabilidad y calidad de sus relojes ha sido demostrada a lo largo del tiempo. Análogo 44 [mm] 50 [m] DESCRIPCIÓN Reloj casio mtp-1302da-3avdf timeless para hombre, tamaño de la caja 44 mm de acero inoxidable, tamaño del pulso 220 mm de acero inoxidable, color plateado, pulso de 220 mm, resistencia al agua hasta 50 metros DETALLES Material Pulso : Acero Inoxidable Color Pulso : Plateado Ancho pulso [mm] : 20 Largo pulso [mm] : 220 Color Bisel : Verde Marca : Casio Calendario : Sí Material Caja : Acero Inoxidable Diseño Caja : Circular Color Caja : Plateado Ancho Caja [mm] : 44 ClaspType : Desplegable Cristal : Mineral Color : Plateado País : Japón Tipo de Función : Cuarzo Género : Hombre Material : Acero Inoxidable MovementJewels : No SwissMade : No ShortDescription : Esfera mate con acabado texturizado ・Correa de acero inoxidable ・Visualización de fecha ・Resistencia al agua de 50 metros Tipo : Análogo Resistencia al Agua [m] : 50 Devoluciones fáciles El consumidor deberá devolver el producto a KRONOTIME S.A.S. por los mismos medios y en las mismas condiciones en que lo recibió. Los costos de transporte y los demás que conlleve la devolución del bien serán cubiertos por el consumidor. El término máximo para ejercer el derecho de retracto será de diez (10) días hábiles contados a partir de la entrega del bien Necesitas ayuda Comunícate con nuestros equipo de servicio al cliente dando clic",
       "imagenes": [
